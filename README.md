@@ -23,6 +23,11 @@ It works fully offline and stores your data on your device.
 - **Your data, your control**: local-first, open JSON schema,
   CSV/JSON export, no tracking by default
 
+## Documentation
+
+- [Feature specification](docs/FEATURES.md)
+- [Architecture decisions and design docs](docs/README.md)
+
 ## Status
 
 🚧 Early development. Feedback and contributions are welcome!
