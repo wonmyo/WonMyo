@@ -34,6 +34,15 @@
   - Lock-screen notification and vibration
 - Notes per set and per exercise **[M]**
 - Keep the screen on during a workout **[M]**
+- Log a past workout after the fact **[M]**
+  - Pick the date and start time (also reachable by tapping a date in the calendar view)
+  - Duration entered manually or left blank
+  - Same set input as live logging (weight, reps, RPE/RIR, set type), without the rest timer
+  - Start from a routine template or from scratch
+- Edit or delete saved sessions **[M]**
+  - Change date/time, exercises, sets, and notes
+  - Add or remove exercises and sets
+  - Statistics, PRs, and muscle volume recalculated after edits
 
 ## 2. Exercise Library
 
@@ -52,7 +61,7 @@
 - Build weekly split programs (3-day split, 5-day split, PPL, etc.) **[2]**
 - Automatic suggestion of today's routine **[2]**
 
-## 4. Per-Muscle Analytics (Core Differentiator)
+## 4. Per-Muscle Analytics
 
 - Weekly set count and total volume per muscle **[2]**
   - Secondary muscle weighting applied (e.g., 0.5 sets)
