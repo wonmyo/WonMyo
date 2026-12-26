@@ -26,6 +26,7 @@ It works fully offline and stores your data on your device.
 ## Documentation
 
 - [Feature specification](docs/FEATURES.md)
+- [Architecture overview](docs/ARCHITECTURE.md)
 - [Architecture decisions and design docs](docs/README.md)
 
 ## Status

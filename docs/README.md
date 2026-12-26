@@ -3,6 +3,7 @@
 | Document | What it answers |
 |---|---|
 | [FEATURES.md](FEATURES.md) | **What** are we building, and in which phase? |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | **Where** does everything live, and how do the parts fit together? |
 | [adr/](adr/) | **Why** did we make each key technical decision? |
 | [design/](design/) | **How** does a specific part work in detail? |
 
@@ -24,7 +25,6 @@ New ADRs start from [0000-template.md](adr/0000-template.md).
 | Document | Status |
 |---|---|
 | [data-model.md](design/data-model.md) | Draft |
-| `ARCHITECTURE.md` | Planned |
 | `design/muscle-volume.md` | Planned |
 | `design/export-schema.md` | Planned |
 | `design/ai-export.md` | Planned |
