@@ -1,7 +1,7 @@
 # Design: Data Model
 
 - **Status**: Draft
-- **Last updated**: 2026-12-13
+- **Last updated**: 2026-12-26
 - **Related**: [FEATURES.md](../FEATURES.md),
   [ADR 0002](../adr/0002-local-first-sqlite-drizzle.md),
   [ADR 0005](../adr/0005-store-weight-in-kg.md),
@@ -34,7 +34,7 @@ migrating existing data**. The same table definitions (Drizzle, in
 
 | Topic | Rule |
 |---|---|
-| Primary keys | User data: client-generated **UUID v7** as `TEXT`. Built-in reference data: fixed slugs (ADR 0006). |
+| Primary keys | User data: client-generated **UUID v7** as `TEXT`. Built-in reference data: fixed slugs (ADR 0006). Exceptions: `exercise_muscles` and `exercise_preferences` are keyed by what they describe, so two devices editing the same item change the same row. |
 | Sync columns | Every user-owned table has `created_at`, `updated_at`, `deleted_at` (nullable). |
 | Timestamps | UTC epoch **milliseconds**, `INTEGER`. |
 | Local day | Sessions store `tz_offset_min` so the calendar shows the day the user actually trained, even after travel. |
@@ -83,6 +83,9 @@ erDiagram
         text muscle_id PK, FK
         text role "primary or secondary"
         real weight "1.0 or 0.5"
+        int created_at
+        int updated_at
+        int deleted_at
     }
     EXERCISE_PREFERENCES {
         text exercise_id PK, FK
@@ -187,6 +190,13 @@ synced. `body_side` drives the front/back heatmap (Phase 2).
 from the dataset; custom exercises get mappings entered by the user. The
 `weight` column (default primary `1.0`, secondary `0.5`) feeds per-muscle set
 counts and volume.
+
+- Mappings of custom exercises are user data: they are synced and use the sync
+  columns. Mappings of built-in exercises are not synced and leave them null,
+  as in `exercises`.
+- Removing a muscle from a custom exercise sets `deleted_at`. Adding it again
+  clears `deleted_at` on the same row, because the key
+  `(exercise_id, muscle_id)` is already taken.
 
 **`exercise_preferences`**: per-user settings for any exercise, including
 built-ins, e.g. the default rest time. Kept separate so that dataset updates
