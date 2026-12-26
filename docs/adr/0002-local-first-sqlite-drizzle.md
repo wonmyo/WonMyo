@@ -23,7 +23,10 @@ and deletion markers (`FEATURES.md` §8).
   is a sync peer, never a requirement.
 - Every syncable table is designed for sync from day one (see
   [data-model.md](../design/data-model.md)):
-  - `id` is a client-generated UUID (v7, time-ordered).
+  - `id` is a client-generated UUID (v7, time-ordered). Exceptions: custom
+    exercises use `custom:<uuid>` ([ADR 0006](0006-exercise-id-slugs.md)), and
+    tables that describe an exercise (`exercise_muscles`,
+    `exercise_preferences`) are keyed by the IDs they refer to.
   - `created_at`, `updated_at` (UTC epoch milliseconds).
   - `deleted_at` soft-delete marker (tombstone) instead of hard deletes.
 - Small, non-relational settings (units, theme, language) are stored in a
@@ -46,8 +49,9 @@ and deletion markers (`FEATURES.md` §8).
     live in shared code.
   - Sync can be added in Phase 3 without migrating existing data.
 - **Negative**
-  - Every query must filter `deleted_at IS NULL`; we will provide helpers to
-    avoid mistakes.
+  - Queries must filter `deleted_at IS NULL` by default; we will provide
+    helpers to avoid mistakes. The exception is reading past logs, which must
+    still find exercises deleted since.
   - Tombstones grow the database slightly; a compaction policy is needed once
     sync exists.
 - **Follow-ups**

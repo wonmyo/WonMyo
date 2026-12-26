@@ -38,7 +38,7 @@ migrating existing data**. The same table definitions (Drizzle, in
 | Sync columns | Every user-owned table has `created_at`, `updated_at`, `deleted_at` (nullable). |
 | Timestamps | UTC epoch **milliseconds**, `INTEGER`. |
 | Local day | Sessions store `tz_offset_min` so the calendar shows the day the user actually trained, even after travel. |
-| Deletes | Soft delete: set `deleted_at` (tombstone). Children are soft-deleted with their parent in the same transaction. |
+| Deletes | Soft delete: set `deleted_at` (tombstone). Children are soft-deleted with their parent in the same transaction. Exception: deleting a custom exercise marks only its `exercises` row (§4.1). |
 | Weight | `weight_kg REAL` only (ADR 0005). |
 | Ordering | Explicit `position INTEGER` columns; no reliance on insertion order. |
 | Enums | Stored as `TEXT` with a `CHECK` constraint; values defined once in `packages/core`. |
@@ -198,6 +198,15 @@ counts and volume.
   clears `deleted_at` on the same row, because the key
   `(exercise_id, muscle_id)` is already taken.
 
+**Deleting a custom exercise** must not change past statistics:
+
+- Only the `exercises` row gets `deleted_at`. Its muscle mappings and the
+  logs that use it stay as they are.
+- The exercise disappears from the library, search and exercise pickers.
+- Past sessions, charts and muscle statistics still read the deleted exercise,
+  for both its name and its mappings. Mappings the user removed individually
+  stay excluded.
+
 **`exercise_preferences`**: per-user settings for any exercise, including
 built-ins, e.g. the default rest time. Kept separate so that dataset updates
 never overwrite user preferences.
@@ -275,7 +284,7 @@ session, ordered by `workout_sessions.started_at`.
 | D4 | Unilateral exercises | Reps per side vs total, and whether to double volume. | Open |
 | D5 | Bodyweight exercises | Use body weight (Phase 2 measurements) for volume of pull-ups etc., or count reps only. | Open |
 | D6 | UUID generation | UUID v7 via a small JS implementation; needs a secure random source (`expo-crypto`). | Proposed |
-| D7 | Tombstone cleanup | Hard-delete tombstones older than N days when sync is off; when sync is on, only after the server has acknowledged them. | Open (Phase 3) |
+| D7 | Tombstone cleanup | Hard-delete tombstones older than N days when sync is off; when sync is on, only after the server has acknowledged them. In both cases, keep a deleted exercise as long as any log refers to it. | Open (Phase 3) |
 
 ## 7. Future tables (not in MVP)
 
