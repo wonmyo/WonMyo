@@ -432,8 +432,9 @@ or `volume_factor`. Once sets exist, this field is locked and says why.
 - Changing the unit changes the display only; stored values stay in kg.
 
 **Export** offers the format (JSON or CSV), says what the file contains, and
-opens the share sheet. Whether workout notes are included is a visible choice
-on this screen (see S6).
+opens the share sheet. Whether notes are included is a visible choice on this
+screen. The screen also says that the file is not encrypted and cannot be
+imported yet ([export-schema.md](export-schema.md)).
 
 ## 7. Empty, loading and error states
 
@@ -445,7 +446,7 @@ on this screen (see S6).
 | Loading | Nothing for short waits; a placeholder in the shape of the content if it takes longer than 300 ms |
 | A set could not be saved | Message at the set with "Try again". The set stays open. |
 | Export failed | The reason and "Try again". No half-written file is shared. |
-| The database could not be updated at launch | A separate screen with the reason, "Try again" and "Export my data" ([data-model.md §8](data-model.md#8-migrations)). No other screen opens. |
+| The database could not be updated at launch | A separate screen with the reason, "Try again" and "Save a copy of my data" ([data-model.md §8](data-model.md#8-migrations)). No other screen opens. |
 
 There is no offline state, because nothing in the MVP needs a network.
 
@@ -556,7 +557,7 @@ these journeys needs a reason in the pull request.
 | S3 | Live workout | Full screen over the tabs, can be minimised (§2) | Proposed |
 | S4 | Place of "Ask AI" | In History, because it works on past workouts (§4.4) | Proposed |
 | S5 | First launch | One screen, no tour (§3.1) | Proposed |
-| S6 | Notes in the JSON and CSV export | Visible switch. On by default would make the file a complete copy; off is the more careful choice and matches "Ask AI". | Open, for `export-schema.md` |
+| S6 | Notes in the JSON and CSV export | Visible switch, on by default ([export-schema.md §6](export-schema.md#6-notes-and-privacy)) | Proposed |
 | S7 | Analytics and crash reports in the MVP | Needs a service that receives them, while the project runs no backend. Could move to a later phase, which removes the setting. | Open |
 | S8 | Rounding of entered weights | Show what was entered (§8). [ADR 0005](../adr/0005-store-weight-in-kg.md) rounds the display to 0.5 kg, which would show 61.25 kg as 61.5 kg. It would need a follow-up ADR. | Open |
 | S9 | Visual design | Colours, type, icons and logo; needed before the first release, not before the first screen | Open |

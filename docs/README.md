@@ -29,7 +29,7 @@ New ADRs start from [0000-template.md](adr/0000-template.md).
 | [exercise-library.md](design/exercise-library.md) | Draft |
 | [workout-session.md](design/workout-session.md) | Draft |
 | [screens.md](design/screens.md) | Draft |
-| `design/export-schema.md` | Planned (MVP) |
+| [export-schema.md](design/export-schema.md) | Draft |
 | `design/ai-export.md` | Planned (MVP) |
 | `design/sync-protocol.md` | Planned (Phase 3) |
 | `design/mcp-server.md` | Planned (server) |
