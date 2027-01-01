@@ -1,6 +1,6 @@
 # 0005. Store all weights in kilograms; convert only for display
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-13
 
 ## Context

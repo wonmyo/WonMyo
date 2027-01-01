@@ -1,6 +1,6 @@
 # 0001. Build the mobile app with React Native + Expo and TypeScript
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-13
 
 ## Context

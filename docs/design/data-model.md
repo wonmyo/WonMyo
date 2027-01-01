@@ -1,8 +1,9 @@
 # Design: Data Model
 
 - **Status**: Draft
-- **Last updated**: 2026-12-26
+- **Last updated**: 2027-01-01
 - **Related**: [FEATURES.md](../FEATURES.md),
+  [calculations.md](calculations.md),
   [ADR 0002](../adr/0002-local-first-sqlite-drizzle.md),
   [ADR 0005](../adr/0005-store-weight-in-kg.md),
   [ADR 0006](../adr/0006-exercise-id-slugs.md)
@@ -72,6 +73,8 @@ erDiagram
         text name_ko
         text equipment
         text movement_pattern
+        text load_type "external, bodyweight or assisted"
+        int volume_factor "1 or 2"
         int is_custom
         int is_deprecated
         int created_at
@@ -185,6 +188,10 @@ synced. `body_side` drives the front/back heatmap (Phase 2).
 - Custom rows have `id = custom:<uuid>`, `is_custom = 1`, and are synced.
 - `equipment`: `barbell | dumbbell | machine | cable | bodyweight | other`.
 - `movement_pattern`: `push | pull | hinge | squat | other`.
+- `load_type`: `external | bodyweight | assisted` and `volume_factor`: `1 | 2`
+  define what the entered weight means
+  ([calculations.md §4](calculations.md#4-what-the-entered-weight-means)).
+  Custom exercises default to `external` and `1`.
 
 **`exercise_muscles`**: muscle mapping with weights. Built-in mappings come
 from the dataset; custom exercises get mappings entered by the user. The
@@ -218,7 +225,7 @@ never overwrite user preferences.
 | Column | Notes |
 |---|---|
 | `started_at` | Required. For retroactive logs, the date and time the user picked. |
-| `ended_at` | Null while a live session is in progress. |
+| `ended_at` | Null while a live session is in progress, and for manual sessions without a duration. |
 | `duration_sec` | Live: computed on finish. Manual: entered or null ("not recorded"). |
 | `source` | `live` or `manual` (retroactive). Lets analytics ignore rest-timer data for manual sessions. |
 | `routine_id` | Routine the session started from, if any. Nullable; the routine may be deleted later. |
@@ -236,11 +243,11 @@ in-progress workout after the app is killed.
 
 | Column | Notes |
 |---|---|
-| `set_type` | `warmup | working | drop | failure`. |
-| `weight_kg` | Null for bodyweight-only sets. Stored in kg. |
+| `set_type` | `warmup`, `working`, `drop` or `failure`. |
+| `weight_kg` | Stored in kg. Weight lifted, added to the body, or help given, depending on the `load_type` of the exercise. Null for bodyweight sets without added weight. |
 | `reps` | Required for a completed set. |
-| `rpe`, `rir` | Both nullable; the user's chosen scale is filled in, the other left null (see D3). |
-| `is_completed`, `completed_at` | A live set is planned first (prefilled from routine or previous session), then completed. `completed_at` starts the rest timer. Null for manual sessions. |
+| `rpe`, `rir` | Both nullable; the user's chosen scale is filled in, the other left null. A `CHECK` allows at most one of them (see D3). |
+| `is_completed`, `completed_at` | A live set is planned first (prefilled from routine or previous session), then completed. `completed_at` starts the rest timer. In manual sessions every saved set has `is_completed = 1` and `completed_at` null, so it counts in statistics. |
 
 ### 4.3 Routines
 
@@ -255,14 +262,13 @@ replaces the routine's exercises and sets in one transaction.
 ## 5. Derived data
 
 Derived values are **never the source of truth**. They are computed by pure
-functions in `packages/core` from the tables above.
+functions in `packages/core` from the tables above. The formulas are defined in
+[calculations.md](calculations.md) and are not repeated here.
 
-| Value | Definition (MVP) | Storage |
-|---|---|---|
-| Set volume | `weight_kg × reps` for `working`, `drop`, `failure` sets; warm-ups excluded | Computed on read |
-| Estimated 1RM | Epley `w × (1 + reps / 30)` for sets with `reps ≤ 12`; formula pluggable | Computed on read |
-| Muscle set count | Σ completed non-warm-up sets × `exercise_muscles.weight` | Computed on read |
-| PRs (Phase 2) | Best 1/3/5/10RM and best session volume per exercise | `pr_cache` table, rebuilt for affected exercises after any edit or delete; not synced |
+| Value | Storage |
+|---|---|
+| Volume, estimated 1RM, sets and volume per muscle, stalled exercises | Computed on read |
+| PRs | Computed on read in the MVP. Phase 2 may add a `pr_cache` table for notifications, rebuilt for affected exercises after any edit or delete; not synced |
 
 Required indexes for charts and the calendar:
 
@@ -278,11 +284,11 @@ session, ordered by `workout_sessions.started_at`.
 
 | # | Topic | Proposal | Status |
 |---|---|---|---|
-| D1 | Supersets | `FEATURES.md` lists superset as a *set type*, but a superset links **exercises**, not single sets. Model it as `superset_group` on `session_exercises` / `routine_exercises`; set types stay `warmup / working / drop / failure`. | Proposed |
+| D1 | Supersets | A superset links **exercises**, not single sets, so it is not a set type. Model it as `superset_group` on `session_exercises` / `routine_exercises`; set types stay `warmup / working / drop / failure`. | Proposed |
 | D2 | Drop sets | Each drop is a separate `sets` row with `set_type = drop`, following the working set it belongs to. | Proposed |
-| D3 | RPE vs RIR | Store whichever the user entered. Analytics convert with `RIR ≈ 10 − RPE` when needed. Alternative: store only RPE. | Open |
-| D4 | Unilateral exercises | Reps per side vs total, and whether to double volume. | Open |
-| D5 | Bodyweight exercises | Use body weight (Phase 2 measurements) for volume of pull-ups etc., or count reps only. | Open |
+| D3 | RPE vs RIR | Store whichever the user entered. Convert only when comparing (calculations C4). Alternative: store only RPE. | Proposed |
+| D4 | Unilateral exercises | Enter reps per side; `exercises.volume_factor` doubles the volume (calculations C2). | Proposed |
+| D5 | Bodyweight exercises | `exercises.load_type`; sets and reps only until body weight is recorded (calculations C3). | Proposed |
 | D6 | UUID generation | UUID v7 via a small JS implementation; needs a secure random source (`expo-crypto`). | Proposed |
 | D7 | Tombstone cleanup | Hard-delete tombstones older than N days when sync is off; when sync is on, only after the server has acknowledged them. In both cases, keep a deleted exercise as long as any log refers to it. | Open (Phase 3) |
 

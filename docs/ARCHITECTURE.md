@@ -1,7 +1,7 @@
 # Architecture
 
 - **Status**: Draft
-- **Last updated**: 2026-12-26
+- **Last updated**: 2027-01-01
 
 This document is a map of WonMyo: which parts exist, what each one is
 responsible for, and the rules that keep them apart. Read it before your
@@ -160,15 +160,15 @@ Repositories load raw sets, `packages/core` turns them into volume, estimated
 1RM and trends, and the screen draws the result. Statistics are not stored, so
 editing or deleting an old session needs no repair step. If a calculation
 becomes too slow, its result may be cached, but the cache must be rebuildable
-from the logs
-([data-model.md §5](design/data-model.md#5-derived-data)).
+from the logs. All formulas are defined in
+[calculations.md](design/calculations.md).
 
 ### Asking an AI [M]
 
 1. The user picks a time range and a prompt template.
 2. `packages/core` computes a summary: volume per muscle, 1RM trends, PRs and
    stalled exercises.
-3. Items the user has not enabled, such as body weight, are removed.
+3. Sensitive items the user has not enabled, such as notes, are removed.
 4. The prompt and summary go to the clipboard or the share sheet.
 
 Nothing leaves the phone before step 4, and step 4 is always a user action

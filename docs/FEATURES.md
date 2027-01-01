@@ -22,7 +22,8 @@
 
 - Start/end sessions, with total workout time tracked automatically **[M]**
 - Per-set input: weight, reps, RPE/RIR **[M]**
-- Set types: warm-up, working set, drop set, failure set, superset **[M]**
+- Set types: warm-up, working set, drop set, failure set **[M]**
+- Supersets: group two or more exercises and alternate their sets **[M]**
 - Previous record for the same exercise shown next to the input fields **[M]**
 - Quick entry **[M]**
   - Copy the previous set
@@ -92,9 +93,12 @@
 - "Ask AI" **[M]**
   - Choose a time range (e.g., last 4 weeks)
   - Generate precomputed summary data: volume per muscle, 1RM trends, PRs, stalled exercises
+    (only the calculations are part of the MVP; their screens follow in later phases)
   - Choose a prompt template: weekly review, routine recommendation, plateau analysis
   - Hand off to an AI app via clipboard copy or the share sheet
-- Export scope settings: toggle sensitive items such as body weight and photos **[M]**
+- Export scope settings: sensitive items are left out unless enabled
+  - Workout notes **[M]**
+  - Body weight, measurements and photos **[2]**
 - Notice about sending data externally (on first use) **[M]**
 - Import AI responses **[2]**
   - Paste a routine in the specified JSON format → schema validation → saved as a routine

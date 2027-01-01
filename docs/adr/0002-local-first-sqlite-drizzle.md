@@ -1,6 +1,6 @@
 # 0002. Local-first storage with SQLite and Drizzle ORM
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-13
 
 ## Context

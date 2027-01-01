@@ -1,6 +1,6 @@
 # 0004. Delegate AI features to external tools instead of a built-in LLM
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-13
 
 ## Context

@@ -1,6 +1,6 @@
 # 0006. Stable slug IDs for built-in exercises, `custom:<uuid>` for user exercises
 
-- **Status**: Proposed
+- **Status**: Accepted
 - **Date**: 2026-12-13
 
 ## Context
