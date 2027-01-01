@@ -5,6 +5,7 @@
 - **Related**: [FEATURES.md](../FEATURES.md),
   [calculations.md](calculations.md),
   [exercise-library.md](exercise-library.md),
+  [workout-session.md](workout-session.md),
   [ADR 0002](../adr/0002-local-first-sqlite-drizzle.md),
   [ADR 0005](../adr/0005-store-weight-in-kg.md),
   [ADR 0006](../adr/0006-exercise-id-slugs.md)
@@ -40,7 +41,7 @@ migrating existing data**. The same table definitions (Drizzle, in
 | Sync columns | Every user-owned table has `created_at`, `updated_at`, `deleted_at` (nullable). |
 | Timestamps | UTC epoch **milliseconds**, `INTEGER`. |
 | Local day | Sessions store `tz_offset_min` so the calendar shows the day the user actually trained, even after travel. |
-| Deletes | Soft delete: set `deleted_at` (tombstone). Children are soft-deleted with their parent in the same transaction. Exception: deleting a custom exercise marks only its `exercises` row (§4.1). |
+| Deletes | Soft delete: set `deleted_at` (tombstone). Children are soft-deleted with their parent in the same transaction. Exception: deleting a custom exercise keeps its muscle mappings and logs (§4.1). |
 | Weight | `weight_kg REAL` only (ADR 0005). |
 | Ordering | Explicit `position INTEGER` columns; no reliance on insertion order. |
 | Enums | Stored as `TEXT` with a `CHECK` constraint; values defined once in `packages/core`. |
@@ -117,8 +118,10 @@ erDiagram
         text id PK
         text session_id FK
         text exercise_id FK
+        text routine_exercise_id FK "origin, may be null"
         int position
         text superset_group
+        int rest_sec
         text notes
         int created_at
         int updated_at
@@ -127,6 +130,7 @@ erDiagram
     SETS {
         text id PK
         text session_exercise_id FK
+        text routine_set_id FK "origin, may be null"
         int position
         text set_type
         real weight_kg
@@ -216,6 +220,8 @@ counts and volume.
 
 - Only the `exercises` row gets `deleted_at`. Its muscle mappings and the
   logs that use it stay as they are.
+- It is removed from routines in the same transaction, after the user confirms
+  ([workout-session.md §9](workout-session.md#9-deleted-exercises)).
 - The exercise disappears from the library, search and exercise pickers.
 - Past sessions, charts and muscle statistics still read the deleted exercise,
   for both its name and its mappings. Mappings the user removed individually
@@ -245,6 +251,10 @@ in-progress workout after the app is killed.
 
 - `superset_group`: exercises in the same session that share this value form
   a superset (see §6, decision D1).
+- `rest_sec`: rest time used in this workout, fixed when the exercise is added.
+- `routine_exercise_id`, and `routine_set_id` on `sets`, name the routine row
+  this one was copied from. They are null for anything added by hand, and may
+  point to a row that has been deleted since.
 
 **`sets`**
 
@@ -264,7 +274,18 @@ turned into a planned session by copying rows.
 
 When a workout started from a routine is finished, the user chooses whether
 to write the changes back to the routine (`FEATURES.md` §3). Write-back
-replaces the routine's exercises and sets in one transaction.
+updates matching rows in place, in one transaction, and keeps target rep ranges
+([workout-session.md §7](workout-session.md#7-finishing)).
+
+### 4.4 Local tables
+
+These belong to one device. They have no sync columns and are never synced or
+exported.
+
+**`session_drafts`**: the unfinished entry or edit of a past workout, at most
+one row: `id`, `session_id` (null for a new workout), `payload` (JSON),
+`updated_at`. See
+[workout-session.md §8](workout-session.md#8-past-and-edited-workouts).
 
 ## 5. Derived data
 
@@ -283,9 +304,10 @@ Required indexes for charts and the calendar:
 - `session_exercises(exercise_id, session_id)`
 - `sets(session_exercise_id, position)`
 
-"Previous record for the same exercise" (§1 of `FEATURES.md`) is the latest
-non-deleted `session_exercises` row for that `exercise_id` in a different
-session, ordered by `workout_sessions.started_at`.
+"Previous record for the same exercise" (§1 of `FEATURES.md`) comes from the
+latest finished session that started before the current one and has a counted
+set of that exercise
+([workout-session.md §3](workout-session.md#suggested-values)).
 
 ## 6. Design decisions and open questions
 

@@ -154,6 +154,9 @@ sequenceDiagram
 - The rest timer is an **end time**, not a counter. JavaScript timers stop in
   the background, so the scheduled notification is what alerts the user.
 
+Drop sets, supersets, recovery and finishing are described in
+[workout-session.md](design/workout-session.md).
+
 ### Viewing statistics [M]
 
 Repositories load raw sets, `packages/core` turns them into volume, estimated

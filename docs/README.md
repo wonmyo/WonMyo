@@ -27,7 +27,7 @@ New ADRs start from [0000-template.md](adr/0000-template.md).
 | [data-model.md](design/data-model.md) | Draft |
 | [calculations.md](design/calculations.md) | Draft |
 | [exercise-library.md](design/exercise-library.md) | Draft |
-| `design/workout-session.md` | Planned (MVP) |
+| [workout-session.md](design/workout-session.md) | Draft |
 | `design/screens.md` | Planned (MVP) |
 | `design/export-schema.md` | Planned (MVP) |
 | `design/ai-export.md` | Planned (MVP) |
