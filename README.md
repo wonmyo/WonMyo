@@ -29,6 +29,29 @@ It works fully offline and stores your data on your device.
 - [Architecture overview](docs/ARCHITECTURE.md)
 - [Architecture decisions and design docs](docs/README.md)
 
+## Development
+
+You need [Node.js](https://nodejs.org) 26 (see `.nvmrc`) and
+[pnpm](https://pnpm.io) 12.
+
+```bash
+pnpm install   # install everything
+pnpm check     # formatting, lint, types and tests, the same as in CI
+pnpm format    # fix the formatting
+```
+
+The app uses native modules, so it runs as a development build, not in Expo Go.
+The first command builds and installs it, which needs Xcode with CocoaPods for
+iOS or Android Studio for Android. After that, `pnpm mobile` is enough.
+
+```bash
+pnpm --filter @wonmyo/mobile ios
+pnpm --filter @wonmyo/mobile android
+```
+
+Where everything lives is described in the
+[architecture overview](docs/ARCHITECTURE.md#2-repository-layout).
+
 ## Status
 
 🚧 Early development. Feedback and contributions are welcome!

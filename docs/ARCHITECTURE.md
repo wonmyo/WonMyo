@@ -12,8 +12,9 @@ It covers only what changes rarely. For features and phases see
 [ADRs](README.md#architecture-decision-records), and for details of one part
 see [design/](design/).
 
-> **Note**: No code has been written yet. This describes the structure we are
-> building towards. Phases (**[M]**, **[2]**, **[3]**) are those of
+> **Note**: The code has only just begun. This describes the structure we are
+> building towards: `packages/db`, `packages/schema` and `apps/server` contain
+> only a README so far. Phases (**[M]**, **[2]**, **[3]**) are those of
 > `FEATURES.md`.
 
 ## 1. System overview

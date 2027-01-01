@@ -1,0 +1,13 @@
+{
+  "id": "barbell-bench-press",
+  "name_en": "Barbell Bench Press",
+  "name_ko": "바벨 벤치프레스",
+  "aliases": ["bench", "flat bench", "벤치", "평벤치"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

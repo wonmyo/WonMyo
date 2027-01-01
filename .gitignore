@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# build output and caches
+.turbo/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Expo
+.expo/
+expo-env.d.ts
+.metro-health-check*
+
+# generated native projects (created by `expo prebuild`)
+apps/mobile/ios/
+apps/mobile/android/
+
+# signing keys, never commit these
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# local settings
+.env*.local
+
+# logs and system files
+npm-debug.*
+.DS_Store

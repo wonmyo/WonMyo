@@ -1,0 +1,4 @@
+{
+  "extends": "@wonmyo/config/tsconfig.json",
+  "include": ["src"]
+}

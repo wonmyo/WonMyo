@@ -78,7 +78,7 @@ The live workout, the workout editor and the routine editor also open the
 
 ### Routes
 
-File paths for Expo Router in `apps/mobile/app`.
+File paths for Expo Router in `apps/mobile/src/app`.
 
 | Route | Screen | Shown as |
 |---|---|---|

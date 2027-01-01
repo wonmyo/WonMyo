@@ -1,0 +1,17 @@
+packages:
+  - apps/*
+  - packages/*
+
+# One version for everything that several packages use.
+catalog:
+  eslint: ^9.39.5
+  prettier: ^3.10.3
+  turbo: ^2.11.19
+  typescript: ~6.0.3
+  vitest: ^5.1.2
+  zod: ^4.6.7
+
+# Install scripts run only for packages listed as true here.
+allowBuilds:
+  # Ships prebuilt binaries, so nothing has to be compiled.
+  '@parcel/watcher': false
