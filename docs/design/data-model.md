@@ -4,6 +4,7 @@
 - **Last updated**: 2027-01-01
 - **Related**: [FEATURES.md](../FEATURES.md),
   [calculations.md](calculations.md),
+  [exercise-library.md](exercise-library.md),
   [ADR 0002](../adr/0002-local-first-sqlite-drizzle.md),
   [ADR 0005](../adr/0005-store-weight-in-kg.md),
   [ADR 0006](../adr/0006-exercise-id-slugs.md)
@@ -64,7 +65,7 @@ erDiagram
         text id PK "slug, e.g. quads"
         text name_en
         text name_ko
-        text body_side "front or back"
+        text body_side "front, back or both"
         text region "upper, lower, core"
     }
     EXERCISES {
@@ -74,7 +75,8 @@ erDiagram
         text equipment
         text movement_pattern
         text load_type "external, bodyweight or assisted"
-        int volume_factor "1 or 2"
+        int volume_factor "1, 2 or 4"
+        text aliases "JSON array of search words"
         int is_custom
         int is_deprecated
         int created_at
@@ -183,15 +185,20 @@ synced. `body_side` drives the front/back heatmap (Phase 2).
 
 **`exercises`**: one table for built-in and custom exercises.
 
-- Built-in rows are seeded and updated from `packages/exercises` on app
-  start (upsert by slug). They are never synced; the sync columns stay null.
+- Built-in rows are seeded from `packages/exercises` and updated at launch when
+  the bundled dataset version has changed (upsert by slug,
+  [exercise-library.md §7](exercise-library.md#7-updating-the-library)).
+  They are never synced; the sync columns stay null.
 - Custom rows have `id = custom:<uuid>`, `is_custom = 1`, and are synced.
 - `equipment`: `barbell | dumbbell | machine | cable | bodyweight | other`.
 - `movement_pattern`: `push | pull | hinge | squat | other`.
-- `load_type`: `external | bodyweight | assisted` and `volume_factor`: `1 | 2`
+- `load_type`: `external | bodyweight | assisted` and `volume_factor`: `1 | 2 | 4`
   define what the entered weight means
   ([calculations.md §4](calculations.md#4-what-the-entered-weight-means)).
   Custom exercises default to `external` and `1`.
+- `aliases` holds extra search words for built-in exercises; null for custom ones.
+- Custom exercises have a name in one language only, so either `name_en` or
+  `name_ko` may be null, but not both.
 
 **`exercise_muscles`**: muscle mapping with weights. Built-in mappings come
 from the dataset; custom exercises get mappings entered by the user. The
@@ -287,7 +294,7 @@ session, ordered by `workout_sessions.started_at`.
 | D1 | Supersets | A superset links **exercises**, not single sets, so it is not a set type. Model it as `superset_group` on `session_exercises` / `routine_exercises`; set types stay `warmup / working / drop / failure`. | Proposed |
 | D2 | Drop sets | Each drop is a separate `sets` row with `set_type = drop`, following the working set it belongs to. | Proposed |
 | D3 | RPE vs RIR | Store whichever the user entered. Convert only when comparing (calculations C4). Alternative: store only RPE. | Proposed |
-| D4 | Unilateral exercises | Enter reps per side; `exercises.volume_factor` doubles the volume (calculations C2). | Proposed |
+| D4 | Unilateral exercises | Enter reps per side; `exercises.volume_factor` multiplies the volume (calculations C2). | Proposed |
 | D5 | Bodyweight exercises | `exercises.load_type`; sets and reps only until body weight is recorded (calculations C3). | Proposed |
 | D6 | UUID generation | UUID v7 via a small JS implementation; needs a secure random source (`expo-crypto`). | Proposed |
 | D7 | Tombstone cleanup | Hard-delete tombstones older than N days when sync is off; when sync is on, only after the server has acknowledged them. In both cases, keep a deleted exercise as long as any log refers to it. | Open (Phase 3) |

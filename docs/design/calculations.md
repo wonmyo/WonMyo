@@ -75,14 +75,15 @@ of dumbbells and a pull-up. Two properties of the exercise settle this.
 | `bodyweight` | Weight **added** to the body; null if none | Pull-up, dip |
 | `assisted` | The **help** given by the machine or band | Assisted pull-up |
 
-**`volume_factor`** is `1` or `2`: how many times the entered weight is moved
-for each entered rep.
+**`volume_factor`** is `1`, `2` or `4`: how many times the entered weight is
+moved for each entered rep.
 
 | Exercise | The user enters | `volume_factor` |
 |---|---|---|
-| Barbell, machine or cable, both sides together | Total weight, reps | 1 |
-| Two dumbbells together | Weight of **one** dumbbell, reps | 2 |
+| One weight for both sides: barbell, machine, cable, or a dumbbell held in both hands | Total weight, reps | 1 |
+| Two dumbbells or two cable handles together | Weight of **one** side, reps | 2 |
 | One side at a time | Weight used, reps **per side** | 2 |
+| Two dumbbells, one leg at a time (split squat, lunge) | Weight of **one** dumbbell, reps **per side** | 4 |
 
 People therefore enter what is printed on the dumbbell and what they count in
 their head. Doing both sides is logged as one set.
@@ -227,7 +228,7 @@ These become unit tests. Results are rounded here only for reading.
 | # | Topic | Proposal | Status |
 |---|---|---|---|
 | C1 | Drops in the set count | A working set and its drops are one set; drops still add volume (§5.4) | Proposed |
-| C2 | Two dumbbells and one-sided exercises (data model D4) | Enter per dumbbell or per side; `volume_factor` doubles the volume (§4) | Proposed |
+| C2 | Two dumbbells and one-sided exercises (data model D4) | Enter per dumbbell or per side; `volume_factor` multiplies the volume (§4) | Proposed |
 | C3 | Bodyweight exercises (data model D5) | `load_type`; no kg volume until body weight is recorded (§4, §5.1) | Proposed |
 | C4 | RPE and RIR (data model D3) | Store what was entered, convert when comparing (§5.5) | Proposed |
 | C5 | Stall thresholds | 28 and 56 days, 3 sessions, 1% (§5.7) | Proposed, to be tuned |
