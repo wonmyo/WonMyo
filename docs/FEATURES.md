@@ -53,7 +53,7 @@
   - Movement patterns: push, pull, hinge, squat
 - Add custom exercises and assign muscles manually **[M]**
 - Exercise search and filters: by muscle, by equipment **[M]**
-- Exercise guides: form cues, common mistakes **[2]**
+- Exercise guides: form cues, common mistakes, illustrations **[2]**
 
 ## 3. Routines & Programs
 

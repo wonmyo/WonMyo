@@ -24,7 +24,8 @@ uses it. The data lives in `packages/exercises`.
 ### Non-goals
 
 - The largest possible library. Custom exercises cover the rest.
-- Form guides, images and videos (Phase 2).
+- Form guides and videos (Phase 2). Illustrations also come in Phase 2, but
+  their rules are set here (§11), so that early contributions follow them.
 - Exercises measured in time or distance (see E3).
 
 ## 2. Source data
@@ -53,13 +54,13 @@ equipment WonMyo supports, and these have gaps that matter here:
 - **Many near-duplicates**, and a few common exercises are missing, such as the
   Bulgarian split squat.
 
-### Images must not be used
+### Its images must not be used
 
 The Unlicense covers the JSON data only. The upstream project states that the
 images were collected from the internet and that it does not own their
 copyright. They must not enter this repository, not even temporarily, because
 Git history keeps them. The same goes for text or images copied from other apps
-and websites.
+and websites. WonMyo makes its own illustrations instead (§11).
 
 ### Attribution
 
@@ -283,7 +284,88 @@ CI rejects a change to `packages/exercises` if:
 Released slugs are recorded in a file that is updated with each release.
 Whether a mapping is **sensible** is decided in review, using §4 and §6.
 
-## 11. Decisions and open questions
+## 11. Illustrations (Phase 2)
+
+WonMyo draws its own illustrations, with the help of AI image tools. Each
+exercise gets two: the **start** and the **end** position.
+
+### 11.1 Allowed input
+
+| Input to the image tool | Allowed? |
+|---|---|
+| Text written for this project | Yes |
+| The WonMyo reference figure (§11.2) | Yes |
+| Photos taken by the contributor for this purpose, with the consent of everyone shown | Yes |
+| Renders of a 3D figure whose license allows it | Yes |
+| Images from free-exercise-db, other apps, websites or books | **No**, neither as a reference nor for tracing |
+
+Photos of people are not committed to the repository. When using an online
+tool, choose a plan that does not train on uploaded images.
+
+### 11.2 Consistent look
+
+- One approved reference figure and style, stored in the repository, is given
+  to the tool for every illustration.
+- The pose comes from a photo or a 3D figure, not from text alone. Text is too
+  vague for joint angles, grip and equipment.
+- Start and end position use the same camera angle, figure and equipment. The
+  angle is the one that shows the movement best, usually from the side.
+- Transparent background, no text, no logos or brand names, readable in light
+  and dark mode.
+
+### 11.3 Choosing a tool
+
+No tool is prescribed, but its terms must let us publish the results in an MIT
+repository **without limits on how others use them**. Terms that forbid certain
+uses of the output for everyone, such as AI training, rule a tool out. Check
+them again before each larger batch, because they change.
+
+Candidates as of January 2027: Nano Banana 3 (Google) and GPT-Image-2.6
+(OpenAI) as online services, Qwen-Image-Edit-2511 and FLUX.2 klein 4B (both
+Apache 2.0) for running locally. The choice is made by drawing the same five
+exercises with each candidate: bench press, squat, deadlift, pull-up and
+lateral raise.
+
+### 11.4 Review
+
+A wrong illustration can teach a harmful movement. Someone with training
+knowledge, other than the person who made it, checks every one:
+
+- joint angles, back position and foot placement
+- grip, hand position and number of fingers
+- equipment: complete, correctly held, physically possible
+- start and end belong to the same movement
+- the picture matches the exercise's name and equipment
+
+An illustration that fails is left out. The app works without one.
+
+### 11.5 Files and records
+
+```
+packages/exercises/images/barbell-bench-press/
+  start.webp
+  end.webp
+  source.json
+```
+
+`source.json` records how the images were made:
+
+```json
+{
+  "tool": "name and version of the model",
+  "created_at": "2027-01-01",
+  "pose_reference": "own photo",
+  "edited_by_hand": true,
+  "reviewed_by": "github-handle"
+}
+```
+
+- CI rejects images without a complete `source.json`, or for an unknown slug.
+- `NOTICE` states that the illustrations were made with AI tools. Purely
+  AI-generated images may not be protected by copyright in some countries, so
+  the project should not rely on owning them.
+
+## 12. Decisions and open questions
 
 | # | Topic | Proposal | Status |
 |---|---|---|---|
@@ -292,4 +374,6 @@ Whether a mapping is **sensible** is decided in review, using §4 and §6.
 | E3 | Timed exercises such as the plank | Not in the MVP: a set needs reps. Would need a `duration_sec` column on `sets`. | Open |
 | E4 | Changing a built-in mapping | Not possible for users. Could be a per-user override or "copy as custom exercise". | Open |
 | E5 | Search by Korean initial consonants (ㅂㅊ → 벤치) | Useful and common in Korean apps, but not needed for the MVP | Open |
-| E6 | Who reviews mappings | At least one person with training knowledge besides the author, once the project has several maintainers | Open |
+| E6 | Who reviews mappings and illustrations | At least one person with training knowledge besides the author, once the project has several maintainers | Open |
+| E7 | Illustrations | Made by the project with AI tools, from own pose references, with a human check (§11) | Proposed |
+| E8 | Existing open illustrations | [free-exercise-animations](https://github.com/RobinJue/free-exercise-animations) (CC BY 4.0, 147 exercises in January 2027) could replace part of the work. It requires credit, has its own look, and its movements would need the same review. | Open |
