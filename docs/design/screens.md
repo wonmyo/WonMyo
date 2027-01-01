@@ -330,7 +330,8 @@ Used for past workouts and for editing saved ones
 
 One screen, top to bottom:
 
-1. **Time range**: last 4, 8 or 12 weeks. Default: 4.
+1. **Time range**: last 4, 8 or 12 complete weeks, plus the current one.
+   Default: 4.
 2. **Question**: weekly review, routine recommendation or plateau analysis.
    Default: weekly review.
 3. **Include workout notes**: off unless enabled before.
@@ -340,7 +341,8 @@ One screen, top to bottom:
 Before the first use, a notice explains that the text leaves the app and is
 then subject to the rules of the chosen AI app. It has to be accepted once. If
 the time range has no workouts, both buttons are inactive and the screen says
-why. The content of the text is defined in `ai-export.md` (planned).
+why. The content of the text and the notice are defined in
+[ai-export.md](ai-export.md).
 
 ## 5. Exercises
 

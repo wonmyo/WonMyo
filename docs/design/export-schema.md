@@ -28,8 +28,8 @@ without making old files unreadable.
 - The import screen and its choices (Phase 2). §7 only makes sure that the
   format allows an import.
 - CSV files from other apps (Phase 2).
-- The summary for AI apps, which has its own format (see `ai-export.md`,
-  planned).
+- The summary for AI apps, which has its own format (see
+  [ai-export.md](ai-export.md)).
 - Sync, which also needs deletion markers (see `sync-protocol.md`, Phase 3).
 
 > **Note**: The MVP can export but not import. Until Phase 2, a JSON file is a

@@ -25,7 +25,7 @@ formula, this one is right.
 
 - Imbalance, recovery and deload rules (Phase 3).
 - Progression suggestions (Phase 3).
-- The layout of the AI summary (see `ai-export.md`, planned).
+- The layout of the AI summary (see [ai-export.md](ai-export.md)).
 
 ## 2. General rules
 
@@ -119,12 +119,16 @@ and assisted exercises show sets and reps until body weight is recorded
 | 13 or more | `null`: the estimate becomes too unreliable |
 
 - Only for `load_type = external` with a weight.
+- Drops are **not** used. They are done tired, so the estimate would be too low.
+  For an exercise done with 15 reps and a drop of 10, it would even be the only
+  value and could lie below the weight actually lifted.
 - It uses the entered weight without `volume_factor`. For dumbbells the result
   is the 1RM per dumbbell, which is the number the user can act on.
 - RPE and RIR are **not** used. Otherwise the chart would jump whenever someone
   forgets to enter them.
 
-An exercise's value for a session is the highest of its counted sets.
+An exercise's value for a session is the highest of its counted sets that are not
+drops.
 
 ### 5.3 Top weight
 
@@ -196,7 +200,19 @@ Compares the best estimated 1RM of two periods, counted back from "now":
 
 For each exercise, the best estimated 1RM of each week in the chosen range.
 Weeks without a value are left out, not filled in. The change is the last
-weekly value minus the first, or `null` with fewer than two values.
+weekly value minus the first, or `null` with fewer than two values. It is shown in
+percent of the first value.
+
+### 5.9 Time range of the AI summary
+
+- "The last N weeks" are the N **complete** weeks before the current week, plus
+  the current week so far.
+- Weeks before the user's first workout are left out.
+- **Averages per week** use the complete weeks only, including weeks without
+  training. Without a complete week, they are `null`.
+- **New records** of a range compare the best value within it with the best
+  value before it. If there is none before it, the first value ever logged
+  takes its place. The rule of 0.01 kg from §5.6 applies.
 
 ## 6. Worked examples
 
@@ -209,7 +225,7 @@ These become unit tests. Results are rounded here only for reading.
 | 1 | warmup | 60 × 10 | not counted | not counted |
 | 2 | working | 100 × 5 | 500 | 116.67 |
 | 3 | working | 100 × 5 | 500 | 116.67 |
-| 4 | drop | 80 × 6 | 480 | 96.00 |
+| 4 | drop | 80 × 6 | 480 | not used |
 
 - Session volume 1480 kg, top weight 100 kg, estimated 1RM 116.67 kg
 - Chest: 2 sets, 1480 kg. Triceps: 1 set, 740 kg.
@@ -244,3 +260,4 @@ These become unit tests. Results are rounded here only for reading.
 | C5 | Stall thresholds | 28 and 56 days, 3 sessions, 1% (§5.7) | Proposed, to be tuned |
 | C6 | Start of the week | Monday for everyone; could become a setting | Proposed |
 | C7 | Volume of bodyweight exercises in Phase 2 | Which share of body weight counts (a push-up moves less than a pull-up), and which body weight applies to old sessions | Open (Phase 2) |
+| C8 | Drops and the estimated 1RM | Not used (§5.2) | Proposed |

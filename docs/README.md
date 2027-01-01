@@ -30,7 +30,7 @@ New ADRs start from [0000-template.md](adr/0000-template.md).
 | [workout-session.md](design/workout-session.md) | Draft |
 | [screens.md](design/screens.md) | Draft |
 | [export-schema.md](design/export-schema.md) | Draft |
-| `design/ai-export.md` | Planned (MVP) |
+| [ai-export.md](design/ai-export.md) | Draft |
 | `design/sync-protocol.md` | Planned (Phase 3) |
 | `design/mcp-server.md` | Planned (server) |
 

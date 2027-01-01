@@ -64,7 +64,7 @@ One pnpm + Turborepo monorepo ([ADR 0003](adr/0003-monorepo-pnpm-turborepo.md)).
 |---|---|---|
 | `apps/mobile` | Expo app: screens, UI state, device integration | Change anything the user sees |
 | `apps/server` | Hono sync API and MCP server, Docker image | Work on sync or MCP tools |
-| `packages/core` | Domain types, enums, Zod schemas, all calculations | Change a formula or a data type |
+| `packages/core` | Domain types, enums, Zod schemas, all calculations, "Ask AI" templates | Change a formula, a data type or an AI question |
 | `packages/db` | Drizzle table definitions and migrations | Change what is stored |
 | `packages/schema` | Public JSON Schema files, generated from `core` | Check the export format |
 | `packages/exercises` | Built-in exercises, muscles and their mapping | Add or correct an exercise |
@@ -176,7 +176,8 @@ from the logs. All formulas are defined in
 4. The prompt and summary go to the clipboard or the share sheet.
 
 Nothing leaves the phone before step 4, and step 4 is always a user action
-([ADR 0004](adr/0004-ai-via-external-apps.md)).
+([ADR 0004](adr/0004-ai-via-external-apps.md)). The text itself is described in
+[ai-export.md](design/ai-export.md).
 
 ### Syncing [3]
 
