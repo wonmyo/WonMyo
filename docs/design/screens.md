@@ -427,7 +427,6 @@ or `volume_factor`. Once sets exist, this field is locked and says why.
 | | Language: system, Korean or English | System |
 | **Data** | Export | – |
 | | Ask AI: include workout notes | Off |
-| | Analytics and crash reports | Off (see S7) |
 | **About** | Version, source code, licenses and credits, medical note, privacy | – |
 
 - Changes apply at once, without a save button or restart.
@@ -476,7 +475,7 @@ There is no offline state, because nothing in the MVP needs a network.
 
 | Value | Shown as |
 |---|---|
-| Entered weight | As entered, up to 2 decimals, without trailing zeros: 60, 62.5, 61.25 (see S8) |
+| Entered weight | As entered, up to 2 decimals, without trailing zeros: 60, 62.5, 61.25 ([ADR 0007](../adr/0007-weight-display.md)) |
 | Estimated 1RM | Rounded to 0.5 kg or 1 lb |
 | Volume | Whole number with separators: 7,240 kg |
 | Duration | 58 min, 1 h 12 min; running: 32:14 |
@@ -513,7 +512,7 @@ There is no offline state, because nothing in the MVP needs a network.
 | Calendar | History tab (§4.1) |
 | Ask AI, its notice and notes setting | Ask AI (§4.4), Settings |
 | JSON and CSV export | Settings, Export (§6) |
-| kg or lb, dark mode, language, opt-in analytics | Settings (§6) |
+| kg or lb, dark mode, language | Settings (§6) |
 | Medical disclaimer | Welcome (§3.1), About |
 
 ### Later phases
@@ -527,7 +526,7 @@ There is no offline state, because nothing in the MVP needs a network.
 | Plate calculator, warm-up sets **[2]** | Live workout: next to the weight, exercise menu |
 | Body measurements **[2]** | Stats |
 | Import of files and AI answers **[2]** | Settings, Ask AI |
-| Server sync **[3]** | Settings |
+| Server sync, opt-in analytics **[3]** | Settings |
 
 Five tabs are the limit. Anything else goes into an existing tab.
 
@@ -560,7 +559,7 @@ these journeys needs a reason in the pull request.
 | S4 | Place of "Ask AI" | In History, because it works on past workouts (§4.4) | Proposed |
 | S5 | First launch | One screen, no tour (§3.1) | Proposed |
 | S6 | Notes in the JSON and CSV export | Visible switch, on by default ([export-schema.md §6](export-schema.md#6-notes-and-privacy)) | Proposed |
-| S7 | Analytics and crash reports in the MVP | Needs a service that receives them, while the project runs no backend. Could move to a later phase, which removes the setting. | Open |
-| S8 | Rounding of entered weights | Show what was entered (§8). [ADR 0005](../adr/0005-store-weight-in-kg.md) rounds the display to 0.5 kg, which would show 61.25 kg as 61.5 kg. It would need a follow-up ADR. | Open |
+| S7 | Analytics and crash reports | Not in the MVP. They need a service that receives them, while the project runs no backend. Until then, the crash statistics of the app stores, from users who allow them in their phone settings, and GitHub issues have to do. | Accepted |
+| S8 | Rounding of entered weights | Shown as entered ([ADR 0007](../adr/0007-weight-display.md)) | Accepted |
 | S9 | Visual design | Colours, type, icons and logo; needed before the first release, not before the first screen | Open |
 | S10 | Routine from a past workout | "Save as routine" in the workout detail. Not in `FEATURES.md`, but a natural way to get a first routine. | Open |

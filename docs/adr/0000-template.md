@@ -36,5 +36,6 @@ How to use:
 2. Open a PR with Status "Proposed". Discussion happens in the PR.
 3. On merge, set Status to "Accepted".
 4. Never rewrite an accepted ADR. To change a decision, write a new ADR
-   and mark the old one "Superseded by NNNN".
+   and mark the old one "Superseded by NNNN". If only a part changes, mark it
+   "Accepted, amended by NNNN".
 -->

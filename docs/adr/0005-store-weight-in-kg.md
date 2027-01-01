@@ -1,6 +1,6 @@
 # 0005. Store all weights in kilograms; convert only for display
 
-- **Status**: Accepted
+- **Status**: Accepted, amended by [0007](0007-weight-display.md)
 - **Date**: 2026-12-13
 
 ## Context

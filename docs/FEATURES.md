@@ -102,7 +102,8 @@
 - Notice about sending data externally (on first use) **[M]**
 - Import AI responses **[2]**
   - Paste a routine in the specified JSON format → schema validation → saved as a routine
-- Multilingual prompt templates (Korean/English), community contributions **[2]**
+- Prompt templates in Korean and English **[M]**
+- Community-contributed prompt templates **[2]**
 
 ## 8. Data Management & Sync
 
@@ -124,7 +125,8 @@
 
 - Dark mode **[M]**
 - Language setting (Korean/English) **[M]**
-- Analytics and crash reports collected only with opt-in consent **[M]**
+- Analytics and crash reports, collected only with opt-in consent **[3]**
+  (nothing is collected before that)
 - Disclaimer that the app does not provide medical advice **[M]**
 - Share workout summary card images **[2]**
 

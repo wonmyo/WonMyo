@@ -15,8 +15,9 @@
 | [0002](adr/0002-local-first-sqlite-drizzle.md) | Local-first storage with SQLite and Drizzle | Accepted |
 | [0003](adr/0003-monorepo-pnpm-turborepo.md) | Monorepo with pnpm workspaces and Turborepo | Accepted |
 | [0004](adr/0004-ai-via-external-apps.md) | AI via external apps and MCP, no built-in LLM | Accepted |
-| [0005](adr/0005-store-weight-in-kg.md) | Store weights in kg, convert for display | Accepted |
+| [0005](adr/0005-store-weight-in-kg.md) | Store weights in kg, convert for display | Accepted, amended by 0007 |
 | [0006](adr/0006-exercise-id-slugs.md) | Slug IDs for built-in exercises, `custom:<uuid>` for user ones | Accepted |
+| [0007](adr/0007-weight-display.md) | Show weights as entered; AI summary in the user's unit | Accepted |
 
 New ADRs start from [0000-template.md](adr/0000-template.md).
 

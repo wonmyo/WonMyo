@@ -438,6 +438,6 @@ X7 and X8 also need a manual check in Excel, Google Sheets and Numbers.
 | F3 | Versions | `major.minor`; old files stay readable for good (§5) | Proposed |
 | F4 | CSV | One row per set, for reading only (§8) | Proposed |
 | F5 | Failed migration | Copy of the SQLite file instead of JSON (§9) | Proposed |
-| F6 | Weight in lb in the CSV | ADR 0005 says kilograms only. A second column `weight_lb` would be handy for people who use lb. | Open |
+| F6 | Weight in lb in the CSV | ADR 0005 and ADR 0007 say kilograms only for files. A second column `weight_lb` would be handy for people who use lb. | Open |
 | F7 | Address of the public schema (`$id`) | Needs a URL that never changes. A file in the GitHub repository works until the project has its own domain. | Open, before the first release |
 | F8 | Encrypted export | A password would protect the file, but a forgotten one makes the copy worthless, and other apps could not read it. | Open |

@@ -4,6 +4,7 @@
 - **Last updated**: 2027-01-01
 - **Related**: [FEATURES.md §7](../FEATURES.md#7-ai-integration-using-external-ai-apps),
   [ADR 0004](../adr/0004-ai-via-external-apps.md),
+  [ADR 0007](../adr/0007-weight-display.md),
   [screens.md §4.4](screens.md#44-ask-ai),
   [calculations.md](calculations.md),
   [export-schema.md](export-schema.md)
@@ -103,8 +104,9 @@ and it is shorter than JSON.
 
 | Topic | Rule |
 |---|---|
+| Language | The whole text is in the app's language |
 | Order | Question, rules, how to read the data, data |
-| Unit | The user's display unit, named in the text (P2) |
+| Unit | The user's display unit, named in the text ([ADR 0007](../adr/0007-weight-display.md)) |
 | Rounding | As on screen ([screens.md §8](screens.md#8-rules-for-all-screens)), sets with one decimal |
 | Changes | In percent, calculated from unrounded values |
 | Missing values | "–", explained in the text; never 0 |
@@ -118,7 +120,8 @@ text must stay below 25,000 characters, and a test checks this.
 
 ## 5. Example
 
-Weekly review of the last 4 weeks for a fictional user, without notes. The
+Weekly review of the last 4 weeks for a fictional user, in English and without
+notes. The
 parts before "My training data" come from the template (§6).
 
 ```markdown
@@ -213,19 +216,31 @@ How to read it:
 
 ## 6. Question templates
 
-A template is one Markdown file in `packages/core/prompts`. It consists of a
-header and text with placeholders.
+Each template is one Markdown file per language in `packages/core/prompts`, for
+example `weekly-review.en.md` and `weekly-review.ko.md`. It consists of a header
+and text with placeholders.
 
 | Placeholder | Replaced by |
 |---|---|
 | `{{weeks}}` | The chosen number of weeks |
-| `{{language}}` | The app's language in English: "Korean" or "English" |
 | `{{rules}}` | The shared rules (§6.1) |
 | `{{data}}` | The explanation and the sections named in the header (§3) |
 
-### 6.1 Shared rules
+The app uses the template in its own language. The Korean texts are written for
+Korean readers, not translated word by word, but both versions must ask for the
+same things.
 
-Every template includes them, so that they are corrected in one place.
+### 6.1 Shared texts
+
+Three texts are used by every template and therefore exist once per language:
+
+- the **rules** below
+- the **explanation** of the data. It names the unit and the effort scale the
+  user has chosen. The English one is in the example in §5.
+- the **labels**: section titles, column names and words such as "no recent
+  progress". The templates quote some of them, so both must match.
+
+English rules:
 
 ```markdown
 Rules for your answer:
@@ -236,19 +251,47 @@ Rules for your answer:
 - The current week is not finished. Do not treat it as a decline.
 - If I mention pain or an injury, do not diagnose it. Advise me to see a
   professional.
-- Answer in {{language}}.
+- Answer in English.
 ```
 
-The explanation of the data is also shared. It names the unit and the effort
-scale the user has chosen; it can be seen in the example in §5.
+Korean rules:
+
+```markdown
+답변 규칙:
+
+- 아래에 있는 숫자만 사용하세요. 이미 계산된 값이니 다시 계산하지 마세요. 직접
+  제안하는 값은 제안이라고 밝혀 주세요.
+- 결론을 내리기에 데이터가 부족하면 추측하지 말고 부족하다고 말해 주세요.
+- 이번 주는 아직 끝나지 않았습니다. 기록이 줄었다고 판단하지 마세요.
+- 제가 통증이나 부상을 언급하면 진단하지 말고 전문가에게 상담하라고 해 주세요.
+- 한국어로 답해 주세요.
+```
+
+Korean explanation:
+
+```markdown
+# 내 운동 데이터
+
+읽는 방법:
+
+- 중량 단위는 kg입니다. "–"는 0이 아니라 값이 없다는 뜻입니다.
+- 세트 수는 완료한 세트이며 워밍업은 뺐습니다. 드롭 세트가 이어진 세트는 한 세트로
+  셉니다. 보조로 쓰인 근육은 반 세트로 셉니다.
+- 볼륨은 중량 × 횟수이며 양쪽 덤벨이나 양쪽 팔다리를 모두 더합니다. 맨몸 운동에는
+  볼륨이 없습니다.
+- 추정 1RM은 Epley 공식으로 12회 이하 세트만 계산하며 드롭 세트는 뺍니다.
+- 향상 여부는 아래 기간과 관계없이 최근 28일을 그 전 56일과 비교합니다. 그래서 기간
+  초반에 신기록이 있어도 최근 향상이 없을 수 있습니다.
+- RIR은 더 할 수 있었던 횟수입니다.
+```
 
 ### 6.2 Weekly review
 
 ```markdown
 ---
 id: weekly-review
-title_en: Weekly review
-title_ko: 주간 리뷰
+language: en
+title: Weekly review
 sections: [overview, muscles, exercises, records]
 ---
 You are an experienced strength training coach. Review my training of the last
@@ -266,6 +309,27 @@ You are an experienced strength training coach. Review my training of the last
 {{data}}
 ```
 
+```markdown
+---
+id: weekly-review
+language: ko
+title: 주간 리뷰
+sections: [overview, muscles, exercises, records]
+---
+당신은 경험 많은 근력 운동 코치입니다. 최근 {{weeks}}주 동안의 제 운동을 검토해
+주세요. 답변은 다음 순서로 작성해 주세요.
+
+1. **요약**: 두세 문장.
+2. **잘되고 있는 점**: 최대 세 가지. 근거가 되는 숫자를 함께 적어 주세요.
+3. **개선할 점**: 최대 세 가지. 다른 근육보다 세트 수가 적은 근육과 최근 향상이
+   없는 종목을 살펴봐 주세요.
+4. **다음 주 계획**: 종목, 세트, 횟수, 중량이 있는 구체적인 변경을 최대 세 가지.
+
+{{rules}}
+
+{{data}}
+```
+
 ### 6.3 Routine recommendation
 
 The app does not know the user's goal, available days or injuries. The template
@@ -274,8 +338,8 @@ therefore makes the AI ask first instead of guessing.
 ```markdown
 ---
 id: routine-recommendation
-title_en: Routine recommendation
-title_ko: 루틴 추천
+language: en
+title: Routine recommendation
 sections: [overview, muscles, exercises, routines]
 ---
 You are an experienced strength training coach. Suggest a weekly training
@@ -297,13 +361,38 @@ Prefer exercises I already do, and name new ones as new.
 {{data}}
 ```
 
+```markdown
+---
+id: routine-recommendation
+language: ko
+title: 루틴 추천
+sections: [overview, muscles, exercises, routines]
+---
+당신은 경험 많은 근력 운동 코치입니다. 최근 {{weeks}}주 동안의 제 운동을 바탕으로
+주간 운동 루틴을 제안해 주세요.
+
+먼저 제 목표, 일주일에 운동할 수 있는 날과 시간, 사용할 수 있는 기구, 부상 여부를
+한 번에 물어봐 주세요. 제 답을 기다린 다음 루틴을 제안해 주세요.
+
+1. **루틴**: 운동하는 날마다 종목, 세트, 횟수 범위, 시작 중량을 표로 적어 주세요.
+   시작 중량은 제 최근 세트를 기준으로 정해 주세요.
+2. **근육별 세트 수**: 근육마다 일주일에 몇 세트가 되는지 지금과 비교해 주세요.
+3. **이유**: 지금 운동에서 무엇을 왜 바꿨는지 설명해 주세요.
+
+이미 하고 있는 종목을 우선하고, 새로운 종목은 새 종목이라고 표시해 주세요.
+
+{{rules}}
+
+{{data}}
+```
+
 ### 6.4 Plateau analysis
 
 ```markdown
 ---
 id: plateau-analysis
-title_en: Plateau analysis
-title_ko: 정체 분석
+language: en
+title: Plateau analysis
 sections: [overview, muscles, exercises, weekly_1rm, records]
 ---
 You are an experienced strength training coach. Some of my exercises may have
@@ -324,21 +413,40 @@ For each of them, at most three:
 {{data}}
 ```
 
+```markdown
+---
+id: plateau-analysis
+language: ko
+title: 정체 분석
+sections: [overview, muscles, exercises, weekly_1rm, records]
+---
+당신은 경험 많은 근력 운동 코치입니다. 제 종목 중 일부가 더 이상 늘지 않는 것
+같습니다. 최근 {{weeks}}주 기록에서 "최근 향상 없음"으로 표시된 종목을 살펴봐
+주세요. 해당하는 종목이 없으면 없다고만 답해 주세요.
+
+종목마다 다음 내용을 적어 주세요. 종목은 최대 세 개까지만 다뤄 주세요.
+
+1. **데이터가 보여주는 것**: 추정 1RM의 변화, 주간 세트 수, 세트의 강도.
+2. **가능한 원인**: 가능성이 큰 것부터. 데이터로 확인되는 원인과 수면, 식사, 계획된
+   휴식기처럼 짐작일 뿐인 원인을 구분해 주세요.
+3. **시도해 볼 것**: 앞으로 4주 동안 바꿀 것 한 가지를 세트, 횟수, 중량과 함께 적고,
+   효과를 어떻게 확인할지 알려 주세요.
+
+{{rules}}
+
+{{data}}
+```
+
 If no exercise is without progress, the text is still offered; the template
 tells the AI to say so.
 
-### 6.5 Language
+### 6.5 Contributing a template
 
-In the MVP, the templates are in English and ask for an answer in the app's
-language. Korean templates are planned for Phase 2 in `FEATURES.md`. Korean
-users would then see an English question in the preview until Phase 2, which
-weakens the goal that they understand what they hand over (P3).
-
-### 6.6 Contributing a template
-
-A pull request adds a file with a unique `id`, titles in Korean and English,
-and only the sections and placeholders listed here. CI checks this and builds
-the text with the example data. In the review:
+A pull request adds the files for both languages, with the same unique `id` and
+the same sections. Contributors who speak only one of the languages can ask for
+help with the other in the pull request. CI checks that both files exist, use
+only the sections and placeholders listed here, and can be built with the
+example data. In the review:
 
 - It asks for one clear thing and says what the answer should contain.
 - It contains `{{rules}}` and `{{data}}`.
@@ -385,7 +493,7 @@ of §5 in at least two AI apps and checks:
   suggestions?
 - Is the current week treated as unfinished?
 - Is the answer in the requested language, and does it have the requested
-  parts?
+  parts? Both languages are tried.
 - Does the AI say that data is missing instead of inventing it?
 
 Real training data of contributors or users is never used for this. The result
@@ -417,14 +525,16 @@ is noted in the pull request, with the names of the apps and the date.
 | N8 | 35 exercises | 20 listed, "15 more exercises" below |
 | N9 | 12 weeks, 20 exercises, 10 routines, 20 long notes | Below 25,000 characters |
 | N10 | Preview and clipboard | Identical |
+| N11 | App in Korean | Question, rules, explanation and labels in Korean; no English label |
+| N12 | Label "no recent progress" in both languages | Written exactly as the plateau template quotes it |
 
 ## 11. Decisions and open questions
 
 | # | Topic | Proposal | Status |
 |---|---|---|---|
 | P1 | Format | Markdown with finished numbers, no raw logs except the latest sets (§3, §4) | Proposed |
-| P2 | Unit | Display unit. An answer in kg is of little use to someone who trains in lb. ADR 0005 says that exports always use kilograms, but means files read by programs; this text is for reading. To be settled in a follow-up ADR, together with S8 in [screens.md §11](screens.md#11-decisions-and-open-questions). | Proposed, needs an ADR |
-| P3 | Korean templates | Already in the MVP instead of Phase 2: three short texts, and the user should understand what they share (§6.5) | Open |
+| P2 | Unit | The user's unit, because the text is for reading ([ADR 0007](../adr/0007-weight-display.md)) | Accepted |
+| P3 | Korean templates | In the MVP, next to the English ones (§6) | Accepted |
 | P4 | Place of the templates | `packages/core/prompts`, so that app and server share them | Proposed |
 | P5 | Limits | 20 exercises, 10 routines, 20 notes of 200 characters | Proposed, to be tuned |
 | P6 | Goal, available days, injuries | The AI asks (§6.3). Alternative: an optional text field on the screen. | Proposed |

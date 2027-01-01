@@ -229,13 +229,14 @@ A pull request that breaks one of these needs an ADR first.
    database access or reading of the current time; pass such values in.
 5. **Packages never import from apps.**
 6. **Stored and exported weights are in kilograms**
-   ([ADR 0005](adr/0005-store-weight-in-kg.md)).
+   ([ADR 0005](adr/0005-store-weight-in-kg.md)). Only screens and the "Ask AI"
+   text use the user's unit ([ADR 0007](adr/0007-weight-display.md)).
 7. **User data is soft-deleted**, and only repositories deal with that
    ([ADR 0002](adr/0002-local-first-sqlite-drizzle.md)).
 8. **Released exercise slugs are never renamed or reused**
    ([ADR 0006](adr/0006-exercise-id-slugs.md)).
 9. **No data leaves the device without the user's action or opt-in.** This
-   includes analytics and crash reports.
+   includes analytics and crash reports, which the MVP does not collect at all.
 
 ## 7. Cross-cutting concerns
 
