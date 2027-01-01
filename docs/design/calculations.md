@@ -104,6 +104,12 @@ and assisted exercises show sets and reps until body weight is recorded
 **Session volume** of an exercise is the sum of its non-null set volumes, or
 `null` if there are none.
 
+**Totals of a workout**, as shown in the summary and the history:
+
+- Volume: the sum of the non-null session volumes of its exercises, or `null`
+  if there are none. Bodyweight and assisted exercises are therefore not in it.
+- Sets: the number of counted sets that are not drops, as in §5.4.
+
 ### 5.2 Estimated 1RM
 
 | Reps | Result |
@@ -127,6 +133,10 @@ An exercise's value for a session is the highest of its counted sets.
 | `external` | Highest `weight_kg` |
 | `bodyweight` | Highest added weight; without added weight, the most reps |
 | `assisted` | Lowest help: less is better |
+
+Added weight and reps cannot share an axis. The charts of a `bodyweight`
+exercise are therefore two separate series: the highest added weight, and the
+most reps in a set without added weight. A session can have a value in both.
 
 ### 5.4 Sets and volume per muscle
 

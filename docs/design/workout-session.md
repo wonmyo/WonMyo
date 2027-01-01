@@ -22,7 +22,7 @@ its states, set entry, the rest timer, recovery, and changes to the routine.
 
 ### Non-goals
 
-- Screen layout (see `screens.md`, planned).
+- Screen layout (see [screens.md](screens.md)).
 - Formulas (see [calculations.md](calculations.md)).
 - Pausing a workout. The duration is simply end minus start.
 - Lock-screen widgets, Live Activities and watch apps (Phase 3 and later).
@@ -63,6 +63,8 @@ or finish the current one first.
   type. All sets start as **open** (`is_completed = 0`).
 - Copied rows remember their origin in `routine_exercise_id` and
   `routine_set_id`, which is needed in §7.
+
+**Exercise added by hand**: added at the end with one open working set.
 
 ### Suggested values
 
@@ -111,7 +113,8 @@ twice, for example by a double tap, has no further effect.
 | RIR | Optional, whole number from 0 to 10 |
 
 - The user chooses RPE or RIR in the settings and sees only that field.
-- Steppers change the weight by 2.5 kg or 5 lb, and reps by 1.
+- Steppers change reps by 1 and the weight by 2.5 kg or 5 lb, which can be
+  changed in the settings.
 - Both `.` and `,` are accepted as the decimal separator.
 
 ### 4.3 Supersets

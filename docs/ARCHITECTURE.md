@@ -155,7 +155,8 @@ sequenceDiagram
   the background, so the scheduled notification is what alerts the user.
 
 Drop sets, supersets, recovery and finishing are described in
-[workout-session.md](design/workout-session.md).
+[workout-session.md](design/workout-session.md), the screens and the navigation
+between them in [screens.md](design/screens.md).
 
 ### Viewing statistics [M]
 
