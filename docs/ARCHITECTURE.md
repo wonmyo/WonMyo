@@ -13,8 +13,8 @@ It covers only what changes rarely. For features and phases see
 see [design/](design/).
 
 > **Note**: The code has only just begun. This describes the structure we are
-> building towards: `packages/db`, `packages/schema` and `apps/server` contain
-> only a README so far. Phases (**[M]**, **[2]**, **[3]**) are those of
+> building towards: `packages/schema` and `apps/server` contain only a README
+> so far. Phases (**[M]**, **[2]**, **[3]**) are those of
 > `FEATURES.md`.
 
 ## 1. System overview

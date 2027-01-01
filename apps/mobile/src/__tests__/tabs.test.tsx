@@ -3,6 +3,7 @@ import { useLocales, type Locale } from 'expo-localization';
 import { renderRouter } from 'expo-router/testing-library';
 
 jest.mock('expo-localization', () => ({ useLocales: jest.fn() }));
+jest.mock('@/db/database', () => ({ prepareDatabase: jest.fn(async () => {}) }));
 
 const openApp = async (languageCode: string, initialUrl: string) => {
   jest.mocked(useLocales).mockReturnValue([{ languageCode } as Locale]);

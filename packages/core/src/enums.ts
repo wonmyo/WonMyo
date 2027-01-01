@@ -19,3 +19,17 @@ export type VolumeFactor = z.infer<typeof VolumeFactor>;
 
 export const SetType = z.enum(['warmup', 'working', 'drop', 'failure']);
 export type SetType = z.infer<typeof SetType>;
+
+export const MuscleRole = z.enum(['primary', 'secondary']);
+export type MuscleRole = z.infer<typeof MuscleRole>;
+
+/** Where a muscle appears on the body figure. */
+export const BodySide = z.enum(['front', 'back', 'both']);
+export type BodySide = z.infer<typeof BodySide>;
+
+export const BodyRegion = z.enum(['upper', 'lower', 'core']);
+export type BodyRegion = z.infer<typeof BodyRegion>;
+
+/** `manual` means the workout was entered afterwards. */
+export const SessionSource = z.enum(['live', 'manual']);
+export type SessionSource = z.infer<typeof SessionSource>;

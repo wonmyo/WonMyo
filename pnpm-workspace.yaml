@@ -4,6 +4,7 @@ packages:
 
 # One version for everything that several packages use.
 catalog:
+  drizzle-orm: ^0.45.4
   eslint: ^9.39.5
   prettier: ^3.10.3
   turbo: ^2.11.19
@@ -13,5 +14,6 @@ catalog:
 
 # Install scripts run only for packages listed as true here.
 allowBuilds:
-  # Ships prebuilt binaries, so nothing has to be compiled.
+  # Ship prebuilt binaries, so nothing has to be compiled.
   '@parcel/watcher': false
+  esbuild: false

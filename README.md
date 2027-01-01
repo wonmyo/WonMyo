@@ -49,6 +49,13 @@ pnpm --filter @wonmyo/mobile ios
 pnpm --filter @wonmyo/mobile android
 ```
 
+After changing a table in `packages/db/src/schema`, create the migration and
+commit it with the change. Never edit a migration that is already on `main`.
+
+```bash
+pnpm --filter @wonmyo/db generate --name add_body_weight   # a short name for the change
+```
+
 Where everything lives is described in the
 [architecture overview](docs/ARCHITECTURE.md#2-repository-layout).
 

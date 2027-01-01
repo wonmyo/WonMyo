@@ -1,0 +1,7 @@
+{
+  "extends": "@wonmyo/config/tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": ["src", "scripts", "drizzle.config.ts"]
+}

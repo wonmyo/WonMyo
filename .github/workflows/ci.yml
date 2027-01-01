@@ -25,6 +25,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
+      # Fails if the tables were changed without creating a migration.
+      - run: pnpm --filter @wonmyo/db generate && test -z "$(git status --porcelain)"
 
   bundle:
     runs-on: ubuntu-latest

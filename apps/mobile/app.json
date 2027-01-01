@@ -13,7 +13,7 @@
     "android": {
       "package": "io.github.wonmyo.app"
     },
-    "plugins": ["expo-router", "expo-localization", "expo-status-bar"],
+    "plugins": ["expo-router", "expo-localization", "expo-status-bar", "expo-sqlite"],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
