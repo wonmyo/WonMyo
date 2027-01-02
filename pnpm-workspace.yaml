@@ -19,3 +19,7 @@ allowBuilds:
   # Ship prebuilt binaries, so nothing has to be compiled.
   '@parcel/watcher': false
   esbuild: false
+
+# Keep folder names under node_modules/.pnpm short. On Windows the Android
+# native build (CMake/ninja) fails once a path passes 260 characters.
+virtualStoreDirMaxLength: 30
