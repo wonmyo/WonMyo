@@ -3,9 +3,11 @@ import { Pressable, StyleSheet, Text } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { useActiveWorkout } from '@/hooks/use-active-workout';
+import { useRestTimer } from '@/hooks/use-rest-timer';
 import { useStrings } from '@/strings';
 
 import { ElapsedTime } from './elapsed-time';
+import { RestTime } from './rest-bar';
 
 /** The way back to a minimised workout, shown above the tabs. */
 export function ActiveWorkoutBar() {
@@ -13,6 +15,7 @@ export function ActiveWorkoutBar() {
   const router = useRouter();
   const { workout: strings } = useStrings();
   const workout = useActiveWorkout();
+  const rest = useRestTimer();
   if (!workout) return null;
 
   const name = workout.routineName ?? strings.name;
@@ -29,6 +32,7 @@ export function ActiveWorkoutBar() {
         ]}
       >
         <Text style={[styles.name, { color: colors.background }]}>{name}</Text>
+        {rest && <RestTime timer={rest} style={[styles.rest, { color: colors.background }]} />}
         <ElapsedTime
           since={workout.startedAt}
           style={[styles.time, { color: colors.background }]}
@@ -48,10 +52,13 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     flexDirection: 'row',
     alignItems: 'center',
+    flexWrap: 'wrap',
+    alignContent: 'center',
     justifyContent: 'space-between',
-    gap: 12,
+    columnGap: 12,
   },
   pressed: { opacity: 0.7 },
   name: { fontSize: 17, fontWeight: '600', flexShrink: 1 },
+  rest: { fontSize: 17, fontWeight: '700' },
   time: { fontSize: 17 },
 });

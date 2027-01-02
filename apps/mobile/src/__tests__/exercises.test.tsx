@@ -7,6 +7,7 @@ import { renderRouter } from 'expo-router/testing-library';
 import { db, prepareDatabase } from '@/db/database';
 import { listExercises } from '@/repositories/exercises';
 
+jest.mock('@/platform/rest-alert', () => jest.requireActual('@/testing/rest-alert'));
 jest.mock('expo-localization', () => ({ useLocales: jest.fn() }));
 jest.mock('@/db/database', () => jest.requireActual('@/testing/database'));
 

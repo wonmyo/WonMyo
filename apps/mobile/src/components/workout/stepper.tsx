@@ -83,7 +83,15 @@ export function Stepper({
 }
 
 /** One step for a tap, and repeated steps while it is held. */
-function StepButton({ sign, label, onStep }: { sign: string; label: string; onStep: () => void }) {
+export function StepButton({
+  sign,
+  label,
+  onStep,
+}: {
+  sign: string;
+  label: string;
+  onStep: () => void;
+}) {
   const { colors } = useTheme();
   const [isHeld, setIsHeld] = useState(false);
   const step = useEffectEvent(onStep);

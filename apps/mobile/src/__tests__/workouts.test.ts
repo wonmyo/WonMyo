@@ -17,6 +17,7 @@ function start(id: string, startedAt: number, exerciseIds: string[] = [BENCH]) {
     exerciseIds.map((exerciseId, index) => ({
       id: `${id}-${index}`,
       exerciseId,
+      restSec: 120,
       set: open(`${id}-${index}`),
     })),
     startedAt,

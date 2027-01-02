@@ -20,9 +20,11 @@
     "expo": "~58.1.5",
     "expo-constants": "~58.0.16",
     "expo-dev-client": "~58.0.23",
+    "expo-font": "~58.0.12",
     "expo-keep-awake": "~58.0.4",
     "expo-linking": "~58.0.18",
     "expo-localization": "~58.0.5",
+    "expo-notifications": "~58.1.12",
     "expo-router": "~58.1.2",
     "expo-sqlite": "~58.0.20",
     "expo-status-bar": "~58.0.6",
@@ -32,6 +34,8 @@
     "react-dom": "19.3.0",
     "react-native": "0.88.2",
     "react-native-gesture-handler": "~3.3.0",
+    "react-native-mmkv": "^4.3.2",
+    "react-native-nitro-modules": "^0.37.2",
     "react-native-reanimated": "4.7.1",
     "react-native-safe-area-context": "~5.11.1",
     "react-native-screens": "~4.31.0",
@@ -54,6 +58,9 @@
   },
   "jest": {
     "preset": "jest-expo",
+    "setupFilesAfterEnv": [
+      "<rootDir>/src/testing/setup.ts"
+    ],
     "transformIgnorePatterns": [
       "node_modules/(?!(.pnpm|(jest-)?react-native|@react-native(-community)?|expo(nent)?|@expo(nent)?/.*|standard-navigation))"
     ]

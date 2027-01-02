@@ -8,12 +8,23 @@
     "scheme": "wonmyo",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "bundleIdentifier": "io.github.wonmyo.app"
+      "bundleIdentifier": "io.github.wonmyo.app",
+      "entitlements": {
+        "com.apple.developer.usernotifications.time-sensitive": true
+      }
     },
     "android": {
-      "package": "io.github.wonmyo.app"
+      "package": "io.github.wonmyo.app",
+      "permissions": ["android.permission.SCHEDULE_EXACT_ALARM", "android.permission.VIBRATE"]
     },
-    "plugins": ["expo-router", "expo-localization", "expo-status-bar", "expo-sqlite"],
+    "plugins": [
+      "expo-router",
+      "expo-localization",
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-font",
+      ["expo-notifications", { "enableRemoteNotifications": false }]
+    ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true

@@ -1,11 +1,13 @@
 import { NativeTabs } from 'expo-router/native-tabs';
 
+import { useRestAlert } from '@/hooks/use-rest-alert';
 import { useWorkoutRecovery } from '@/hooks/use-workout-recovery';
 import { useStrings } from '@/strings';
 
 export default function TabsLayout() {
   const { tabs } = useStrings();
   useWorkoutRecovery();
+  useRestAlert();
   return (
     <NativeTabs>
       <NativeTabs.Trigger name="index">

@@ -138,7 +138,8 @@ Completing a set starts the timer, except when:
 - the next open set of the exercise is a drop, or
 - the superset round is not complete yet.
 
-There is one timer. Completing another set replaces it.
+There is one timer. Completing another set replaces it, or ends it if no rest
+follows that set.
 
 ### 5.2 How long it runs
 
@@ -150,7 +151,7 @@ The rest time is fixed when an exercise is added to the workout, and saved in
 3. the general default from the settings, initially 120 seconds
 
 In a superset, the rest time of the exercise completed last applies. A value of
-0 turns the timer off. Changing the rest time during a workout affects this
+0 turns the timer off; the longest rest is 30 minutes. Changing the rest time during a workout affects this
 workout only, with the option to make it the exercise's default.
 
 ### 5.3 How it works
@@ -161,12 +162,16 @@ The timer is a stored **end time**, not a running counter:
 ends_at = completed_at + rest_sec ± adjustments
 ```
 
-- The active timer (`set_id`, `ends_at` and the ID of the scheduled alert) is
-  kept in MMKV, so it survives a restart. It belongs to this device and is
-  neither synced nor exported.
-- The user can add or remove 15 seconds, or skip the rest. Each change cancels
-  the alert and schedules a new one.
-- After the end, the screen counts upwards, so the real rest stays visible.
+- The active timer (`set_id`, `started_at` and `ends_at`) is kept in MMKV, so
+  it survives a restart. It belongs to this device and is neither synced nor
+  exported.
+- The alert always has the same ID, so a new one takes the place of the one
+  before. It follows the timer and the next set: when either changes, it is
+  scheduled again.
+- The user can add or remove 15 seconds, or skip the rest. Adding time to a rest
+  that is over starts it again from now.
+- After the end, the screen counts upwards, so the real rest stays visible. A
+  rest that ended while the app was closed is not shown any more.
 - The remaining time never exceeds the full rest time, in case the phone's
   clock is set back.
 
@@ -175,17 +180,19 @@ ends_at = completed_at + rest_sec ± adjustments
 | App state | At the end of the rest |
 |---|---|
 | Workout open on screen | Vibration and a visual change, no system notification |
-| Other screen of the app | Short message inside the app, and vibration |
+| Other screen of the app | The bar with the running rest says "Rest over", and vibration |
 | Background, locked or closed | Notification with sound and vibration, naming the next set |
 
 The notification is scheduled when the timer starts, because JavaScript does
-not run reliably in the background. Tapping it opens the workout.
+not run reliably in the background. Tapping it opens the workout. It disappears
+when the app is opened.
 
 ### 5.5 Permissions
 
 Permission is requested when the first rest timer starts, after a short
-explanation, not when the app is first opened. Without it, the timer works only
-inside the app, and the workout screen says so.
+explanation, not when the app is first opened. The app explains and asks only
+once. Without the permission, the timer works only inside the app, and the
+workout screen says so and offers to turn it on.
 
 | Platform | What is needed |
 |---|---|
@@ -194,8 +201,8 @@ inside the app, and the workout screen says so.
 | **Android 12 and later** | Also the "Alarms & reminders" permission (`SCHEDULE_EXACT_ALARM`). Android 14 and later deny it to newly installed apps by default. |
 
 Without the Android alarm permission, the system may deliver the alert much too
-late for a rest timer. The app therefore explains it, opens the system setting,
-and checks it again at each launch. `USE_EXACT_ALARM` would be granted
+late for a rest timer. The workout screen therefore says so and opens the system
+setting, and the app checks it again whenever it is opened. `USE_EXACT_ALARM` would be granted
 automatically, but Google Play restricts who may use it, so we do not rely on
 it.
 

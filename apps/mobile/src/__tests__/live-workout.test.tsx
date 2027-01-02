@@ -7,6 +7,7 @@ import { Alert } from 'react-native';
 import { db, prepareDatabase } from '@/db/database';
 import * as workouts from '@/repositories/workouts';
 
+jest.mock('@/platform/rest-alert', () => jest.requireActual('@/testing/rest-alert'));
 jest.mock('expo-localization', () => ({ useLocales: jest.fn() }));
 jest.mock('@/db/database', () => jest.requireActual('@/testing/database'));
 jest.mock('@/platform/new-id', () => {
@@ -47,7 +48,8 @@ const logLastTime = () => {
   const startedAt = Date.now() - 48 * HOUR;
   workouts.insertWorkout({ id: 'last', startedAt, tzOffsetMin: 0 });
   const set = { id: 'last', setType: 'working', weightKg: 60, reps: 9 } as const;
-  workouts.appendExercises('last', [{ id: 'last', exerciseId: 'barbell-bench-press', set }], 1);
+  const exerciseId = 'barbell-bench-press';
+  workouts.appendExercises('last', [{ id: 'last', exerciseId, restSec: 120, set }], 1);
   workouts.completeSet('last', set, startedAt + 1);
   workouts.finishWorkout('last', startedAt + 2, startedAt + 2);
 };
@@ -190,7 +192,7 @@ describe('after a restart', () => {
     const startedAt = Date.now() - (hours + 1) * HOUR;
     workouts.insertWorkout({ id: 'w', startedAt, tzOffsetMin: 0 });
     const set = { id: 'w', setType: 'working', weightKg: 60, reps: 9 } as const;
-    workouts.appendExercises('w', [{ id: 'w', exerciseId: 'dip', set }], startedAt);
+    workouts.appendExercises('w', [{ id: 'w', exerciseId: 'dip', restSec: 120, set }], startedAt);
     workouts.completeSet('w', set, startedAt + HOUR);
     return startedAt;
   };

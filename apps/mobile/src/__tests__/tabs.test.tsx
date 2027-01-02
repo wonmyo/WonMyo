@@ -2,6 +2,7 @@ import { screen } from '@testing-library/react-native';
 import { useLocales, type Locale } from 'expo-localization';
 import { renderRouter } from 'expo-router/testing-library';
 
+jest.mock('@/platform/rest-alert', () => jest.requireActual('@/testing/rest-alert'));
 jest.mock('expo-localization', () => ({ useLocales: jest.fn() }));
 jest.mock('@/db/database', () => jest.requireActual('@/testing/database'));
 

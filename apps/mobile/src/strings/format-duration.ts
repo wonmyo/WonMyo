@@ -17,3 +17,8 @@ export function formatElapsed(milliseconds: number): string {
   const rest = two(seconds % 60);
   return hours > 0 ? `${hours}:${two(minutes)}:${rest}` : `${minutes}:${rest}`;
 }
+
+/** The rest time of an exercise, such as "2:00". */
+export function formatRestTime(seconds: number, { rest }: Strings): string {
+  return seconds === 0 ? rest.off : formatElapsed(seconds * 1000);
+}

@@ -18,11 +18,16 @@ import { ActionMenu, type Menu } from '@/components/action-menu';
 import { Button } from '@/components/button';
 import { ElapsedTime } from '@/components/elapsed-time';
 import { IconButton } from '@/components/icon-button';
+import { RestAlertNotice } from '@/components/rest-alert-notice';
+import { RestBar } from '@/components/rest-bar';
 import { ExerciseBlock } from '@/components/workout/exercise-block';
+import { RestTimeSheet } from '@/components/workout/rest-time-sheet';
 import { useActiveWorkout } from '@/hooks/use-active-workout';
 import { useEndWorkout } from '@/hooks/use-end-workout';
 import type { LoggedExercise, Workout } from '@/repositories/workouts';
 import { useLanguage, useStrings } from '@/strings';
+import { formatRestTime } from '@/strings/format-duration';
+import { restTimeOf, saveRestTime } from '@/use-cases/rest';
 import {
   addDrop,
   addSet,
@@ -36,8 +41,8 @@ const KEEP_AWAKE = 'workout';
 const UNDO_MS = 6000;
 
 /**
- * The live workout, docs/design/screens.md §3.3. Rest timer, supersets, notes,
- * and RPE or RIR follow.
+ * The live workout, docs/design/screens.md §3.3. Supersets, notes, and RPE or
+ * RIR follow.
  */
 export default function WorkoutScreen() {
   const { colors } = useTheme();
@@ -77,6 +82,8 @@ function LiveWorkout({ workout }: { workout: Workout }) {
   /** The set the user tapped, until the next one is completed. */
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [menu, setMenu] = useState<Menu | null>(null);
+  /** The exercise whose rest time is being changed. */
+  const [resting, setResting] = useState<LoggedExercise | null>(null);
   const [deleted, setDeleted] = useState<{ text: string; undo: () => void } | null>(null);
 
   const allSets = workout.exercises.flatMap((exercise) => exercise.sets);
@@ -128,6 +135,10 @@ function LiveWorkout({ workout }: { workout: Workout }) {
     setMenu({
       title: displayName(exercise, language),
       actions: [
+        {
+          label: exerciseMenu.restTime(formatRestTime(restTimeOf(exercise), strings)),
+          onPress: () => setResting(exercise),
+        },
         ...(index > 0
           ? [
               {
@@ -182,6 +193,8 @@ function LiveWorkout({ workout }: { workout: Workout }) {
         />
         <Button label={strings.workout.finish.action} onPress={() => askToFinish(workout)} />
       </View>
+
+      <RestAlertNotice />
 
       <KeyboardAvoidingView
         behavior="padding"
@@ -239,6 +252,15 @@ function LiveWorkout({ workout }: { workout: Workout }) {
             }}
           />
         </View>
+      )}
+      <RestBar />
+      {resting && (
+        <RestTimeSheet
+          name={displayName(resting, language)}
+          restSec={restTimeOf(resting)}
+          onSave={(restSec, isDefault) => save(() => saveRestTime(resting, restSec, isDefault))}
+          onClose={() => setResting(null)}
+        />
       )}
       {menu && <ActionMenu menu={menu} onClose={() => setMenu(null)} />}
     </>

@@ -7,6 +7,7 @@ import { Button } from '@/components/button';
 import { ExerciseLibrary } from '@/components/exercise-library';
 import { ExerciseRow } from '@/components/exercise-row';
 import { IconButton } from '@/components/icon-button';
+import { RestBar } from '@/components/rest-bar';
 import { useActiveWorkout } from '@/hooks/use-active-workout';
 import { useStrings } from '@/strings';
 import { addExercises } from '@/use-cases/workout';
@@ -57,6 +58,7 @@ export default function ExercisePickerScreen() {
           />
         )}
       />
+      <RestBar />
     </SafeAreaView>
   );
 }

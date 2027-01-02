@@ -211,7 +211,7 @@ scrolling.
 | **`...` of an exercise** | Note, rest time, superset, move, delete, open exercise detail. |
 | **`...` of a superset** | Also "Remove from superset". Members share a bar on the left and the label "Superset A". |
 | **Weight label** | Says what to enter when it is not the total: "kg per dumbbell", "kg added", "kg help" ([calculations.md §4](calculations.md#4-what-the-entered-weight-means)). |
-| **Rest bar** | Only while resting. After the end it counts upwards. |
+| **Rest bar** | Only while resting. After the end it counts upwards, in inverted colours. Also shown in the exercise picker. |
 | **Notices** | A line under the header if rest alerts are not allowed, with a button that opens the setting. |
 
 - Values of an open set are saved as they change, so a restart also brings back

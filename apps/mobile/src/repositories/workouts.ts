@@ -1,5 +1,12 @@
 import type { SetType, WorkoutExercise, WorkoutSet } from '@wonmyo/core';
-import { exercises, routines, sessionExercises, sets, workoutSessions } from '@wonmyo/db';
+import {
+  exercisePreferences,
+  exercises,
+  routines,
+  sessionExercises,
+  sets,
+  workoutSessions,
+} from '@wonmyo/db';
 import { and, asc, desc, eq, gte, inArray, isNotNull, isNull, lt, ne, or } from 'drizzle-orm';
 
 import { db } from '@/db/database';
@@ -12,6 +19,8 @@ export interface LoggedExercise extends WorkoutExercise {
   nameEn: string | null;
   nameKo: string | null;
   equipment: (typeof exercises.$inferSelect)['equipment'];
+  /** 0 if the rest timer is off. Null means the general default. */
+  restSec: number | null;
 }
 
 export interface Workout {
@@ -79,6 +88,7 @@ function readWorkoutWhere(condition: typeof isInProgress): Workout | null {
       equipment: exercises.equipment,
       loadType: exercises.loadType,
       volumeFactor: exercises.volumeFactor,
+      restSec: sessionExercises.restSec,
     })
     .from(sessionExercises)
     .innerJoin(exercises, eq(exercises.id, sessionExercises.exerciseId))
@@ -160,6 +170,18 @@ export function readLastSets(exerciseId: string, before: number): WorkoutSet[] {
     .all();
 }
 
+/** The user's own rest time for an exercise, if there is one. */
+export function readDefaultRestSec(exerciseId: string): number | null {
+  const row = db
+    .select({ restSec: exercisePreferences.defaultRestSec })
+    .from(exercisePreferences)
+    .where(
+      and(eq(exercisePreferences.exerciseId, exerciseId), isNull(exercisePreferences.deletedAt)),
+    )
+    .get();
+  return row?.restSec ?? null;
+}
+
 // --- The workout in progress, for screens ----------------------------------
 
 const listeners = new Set<() => void>();
@@ -208,7 +230,7 @@ export function insertWorkout(workout: { id: string; startedAt: number; tzOffset
 /** Adds exercises with one set each at the end of a workout. */
 export function appendExercises(
   sessionId: string,
-  added: readonly { id: string; exerciseId: string; set: NewSet }[],
+  added: readonly { id: string; exerciseId: string; restSec: number; set: NewSet }[],
   now: number,
 ): void {
   write((tx) => {
@@ -219,11 +241,11 @@ export function appendExercises(
       .orderBy(desc(sessionExercises.position))
       .limit(1)
       .get();
-    added.forEach(({ id, exerciseId, set }, index) => {
+    added.forEach(({ id, exerciseId, restSec, set }, index) => {
       const times = { createdAt: now, updatedAt: now };
       const position = (last?.position ?? -1) + 1 + index;
       tx.insert(sessionExercises)
-        .values({ id, sessionId, exerciseId, position, ...times })
+        .values({ id, sessionId, exerciseId, restSec, position, ...times })
         .run();
       tx.insert(sets)
         .values({ ...set, sessionExerciseId: id, position: 0, ...times })
@@ -274,13 +296,15 @@ export function updateSet(
   });
 }
 
-/** Completing a set that is already completed has no effect. */
-export function completeSet(id: string, values: SetValues, now: number): void {
-  write((tx) => {
-    tx.update(sets)
+/** Returns false without an effect if the set is already completed. */
+export function completeSet(id: string, values: SetValues, now: number): boolean {
+  return write((tx) => {
+    const { changes } = tx
+      .update(sets)
       .set({ ...values, isCompleted: true, completedAt: now, updatedAt: now })
       .where(and(eq(sets.id, id), eq(sets.isCompleted, false)))
       .run();
+    return changes > 0;
   });
 }
 
@@ -346,6 +370,27 @@ export function moveExercise(sessionId: string, id: string, by: -1 | 1, now: num
         .where(eq(sessionExercises.id, row.id))
         .run();
     }
+  });
+}
+
+/** Changes the rest time in this workout, and as the exercise's default if wanted (§5.2). */
+export function updateRestTime(
+  { id, exerciseId }: Pick<LoggedExercise, 'id' | 'exerciseId'>,
+  restSec: number,
+  isDefault: boolean,
+  now: number,
+): void {
+  write((tx) => {
+    tx.update(sessionExercises)
+      .set({ restSec, updatedAt: now })
+      .where(eq(sessionExercises.id, id))
+      .run();
+    if (!isDefault) return;
+    const values = { defaultRestSec: restSec, updatedAt: now, deletedAt: null };
+    tx.insert(exercisePreferences)
+      .values({ exerciseId, createdAt: now, ...values })
+      .onConflictDoUpdate({ target: exercisePreferences.exerciseId, set: values })
+      .run();
   });
 }
 
