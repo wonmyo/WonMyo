@@ -1,0 +1,13 @@
+{
+  "id": "cable-rope-triceps-pushdown",
+  "name_en": "Cable Rope Triceps Pushdown",
+  "name_ko": "케이블 로프 트라이셉스 푸시다운",
+  "aliases": ["rope pushdown", "로프 푸시다운", "로프 푸쉬다운"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

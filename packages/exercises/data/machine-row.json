@@ -1,0 +1,18 @@
+{
+  "id": "machine-row",
+  "name_en": "Machine Row",
+  "name_ko": "머신 로우",
+  "aliases": [
+    "seated row machine",
+    "chest-supported row machine",
+    "시티드 로우 머신",
+    "체스트 서포티드 로우"
+  ],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

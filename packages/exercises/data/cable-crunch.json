@@ -1,0 +1,13 @@
+{
+  "id": "cable-crunch",
+  "name_en": "Cable Crunch",
+  "name_ko": "케이블 크런치",
+  "aliases": ["kneeling cable crunch", "닐링 케이블 크런치"],
+  "equipment": "cable",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

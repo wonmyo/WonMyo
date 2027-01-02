@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-goblet-squat",
+  "name_en": "Dumbbell Goblet Squat",
+  "name_ko": "덤벨 고블릿 스쿼트",
+  "aliases": ["goblet squat", "고블렛 스쿼트", "고블릿 스쿼트"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

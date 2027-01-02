@@ -1,0 +1,13 @@
+{
+  "id": "leg-extension",
+  "name_en": "Leg Extension",
+  "name_ko": "레그 익스텐션",
+  "aliases": ["레그익스텐션", "대퇴사두 머신"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

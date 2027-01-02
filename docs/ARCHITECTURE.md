@@ -66,7 +66,7 @@ One pnpm + Turborepo monorepo ([ADR 0003](adr/0003-monorepo-pnpm-turborepo.md)).
 | `apps/mobile` | Expo app: screens, UI state, device integration | Change anything the user sees |
 | `apps/server` | Hono sync API and MCP server, Docker image | Work on sync or MCP tools |
 | `packages/core` | Domain types, enums, Zod schemas, all calculations, "Ask AI" templates | Change a formula, a data type or an AI question |
-| `packages/db` | Drizzle table definitions and migrations | Change what is stored |
+| `packages/db` | Drizzle table definitions, migrations, loading of the built-in exercises | Change what is stored |
 | `packages/schema` | Public JSON Schema files, generated from `core` | Check the export format |
 | `packages/exercises` | Built-in exercises, muscles and their mapping | Add or correct an exercise |
 | `packages/config` | Shared TypeScript, ESLint and Prettier settings | Change tooling |

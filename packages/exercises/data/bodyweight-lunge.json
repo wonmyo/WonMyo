@@ -1,0 +1,13 @@
+{
+  "id": "bodyweight-lunge",
+  "name_en": "Bodyweight Lunge",
+  "name_ko": "맨몸 런지",
+  "aliases": ["런지"],
+  "equipment": "bodyweight",
+  "movement_pattern": "squat",
+  "load_type": "bodyweight",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-decline-bench-press",
+  "name_en": "Dumbbell Decline Bench Press",
+  "name_ko": "덤벨 디클라인 벤치프레스",
+  "aliases": ["decline dumbbell press", "디클라인 덤벨 프레스"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

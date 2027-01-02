@@ -1,0 +1,13 @@
+{
+  "id": "one-leg-leg-extension",
+  "name_en": "One-Leg Leg Extension",
+  "name_ko": "원레그 레그 익스텐션",
+  "aliases": ["single-leg extension", "한발 레그 익스텐션"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

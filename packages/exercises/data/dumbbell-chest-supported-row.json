@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-chest-supported-row",
+  "name_en": "Dumbbell Chest-Supported Row",
+  "name_ko": "덤벨 체스트 서포티드 로우",
+  "aliases": ["incline dumbbell row", "인클라인 덤벨 로우"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

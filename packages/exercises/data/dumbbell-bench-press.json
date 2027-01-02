@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-bench-press",
+  "name_en": "Dumbbell Bench Press",
+  "name_ko": "덤벨 벤치프레스",
+  "aliases": ["dumbbell press", "db bench", "덤벨 프레스", "덤벨 벤치"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

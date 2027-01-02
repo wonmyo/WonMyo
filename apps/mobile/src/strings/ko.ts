@@ -13,5 +13,20 @@ export const ko: Strings = {
     retry: '다시 시도',
   },
   comingSoon: '아직 만들지 않았습니다',
-  libraryCount: (muscles) => `근육 ${muscles}개가 등록되어 있습니다`,
+  library: {
+    search: '종목 검색',
+    muscleFilter: '근육으로 거르기',
+    equipmentFilter: '장비로 거르기',
+    secondaryMatches: '보조로 쓰이는 종목',
+    noMatch: '찾는 종목이 없습니다',
+    lastDone: (date) => `마지막 ${date}`,
+  },
+  equipment: {
+    barbell: '바벨',
+    dumbbell: '덤벨',
+    machine: '머신',
+    cable: '케이블',
+    bodyweight: '맨몸',
+    other: '기타',
+  },
 };

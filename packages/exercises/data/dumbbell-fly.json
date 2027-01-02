@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-fly",
+  "name_en": "Dumbbell Fly",
+  "name_ko": "덤벨 플라이",
+  "aliases": ["chest fly", "flye", "덤벨 체스트 플라이"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

@@ -1,3 +1,5 @@
+import type { Equipment } from '@wonmyo/core';
+
 export const en = {
   tabs: {
     workout: 'Workout',
@@ -11,7 +13,22 @@ export const en = {
     retry: 'Try again',
   },
   comingSoon: 'Not built yet',
-  libraryCount: (muscles: number) => `${muscles} muscles in the library`,
+  library: {
+    search: 'Search exercises',
+    muscleFilter: 'Filter by muscle',
+    equipmentFilter: 'Filter by equipment',
+    secondaryMatches: 'Also trained by',
+    noMatch: 'No exercise found',
+    lastDone: (date: string) => `Last done ${date}`,
+  },
+  equipment: {
+    barbell: 'Barbell',
+    dumbbell: 'Dumbbell',
+    machine: 'Machine',
+    cable: 'Cable',
+    bodyweight: 'Bodyweight',
+    other: 'Other',
+  } satisfies Record<Equipment, string>,
 };
 
 export type Strings = typeof en;

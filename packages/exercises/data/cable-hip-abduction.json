@@ -1,0 +1,13 @@
+{
+  "id": "cable-hip-abduction",
+  "name_en": "Cable Hip Abduction",
+  "name_ko": "케이블 힙 어브덕션",
+  "aliases": ["cable side leg raise", "케이블 사이드 레그레이즈"],
+  "equipment": "cable",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["abductors"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

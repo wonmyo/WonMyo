@@ -1,0 +1,13 @@
+{
+  "id": "one-leg-standing-leg-curl",
+  "name_en": "One-Leg Standing Leg Curl",
+  "name_ko": "원레그 스탠딩 레그컬",
+  "aliases": ["standing leg curl", "스탠딩 레그컬"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["hamstrings"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

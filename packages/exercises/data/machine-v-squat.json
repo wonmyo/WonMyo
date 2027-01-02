@@ -1,0 +1,13 @@
+{
+  "id": "machine-v-squat",
+  "name_en": "Machine V-Squat",
+  "name_ko": "머신 브이스쿼트",
+  "aliases": ["v squat", "브이 스쿼트", "v스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

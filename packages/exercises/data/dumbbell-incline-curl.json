@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-incline-curl",
+  "name_en": "Dumbbell Incline Curl",
+  "name_ko": "덤벨 인클라인 컬",
+  "aliases": ["incline biceps curl", "인클라인 덤벨 컬"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

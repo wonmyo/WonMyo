@@ -1,0 +1,13 @@
+{
+  "id": "machine-back-extension",
+  "name_en": "Machine Back Extension",
+  "name_ko": "머신 백 익스텐션",
+  "aliases": ["lower back machine", "허리 머신", "로어백 머신"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lower-back"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

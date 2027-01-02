@@ -1,0 +1,13 @@
+{
+  "id": "barbell-thruster",
+  "name_en": "Barbell Thruster",
+  "name_ko": "바벨 쓰러스터",
+  "aliases": ["스러스터"],
+  "equipment": "barbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes", "front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

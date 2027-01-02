@@ -1,0 +1,13 @@
+{
+  "id": "barbell-hip-thrust",
+  "name_en": "Barbell Hip Thrust",
+  "name_ko": "바벨 힙쓰러스트",
+  "aliases": ["힙 쓰러스트", "힙 스러스트"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

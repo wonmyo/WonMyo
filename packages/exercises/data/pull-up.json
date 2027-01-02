@@ -1,0 +1,13 @@
+{
+  "id": "pull-up",
+  "name_en": "Pull-Up",
+  "name_ko": "풀업",
+  "aliases": ["overhand pull-up", "턱걸이"],
+  "equipment": "bodyweight",
+  "movement_pattern": "pull",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": ["biceps", "upper-back"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "lat-pulldown",
+  "name_en": "Lat Pulldown",
+  "name_ko": "랫풀다운",
+  "aliases": ["pull-down", "lat pull", "랫 풀 다운", "렛풀다운"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": ["biceps", "upper-back"],
+  "is_deprecated": false
+}

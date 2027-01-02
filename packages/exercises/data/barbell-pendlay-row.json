@@ -1,0 +1,13 @@
+{
+  "id": "barbell-pendlay-row",
+  "name_en": "Barbell Pendlay Row",
+  "name_ko": "바벨 펜들레이 로우",
+  "aliases": ["펜들레이 로우"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "one-leg-glute-bridge",
+  "name_en": "One-Leg Glute Bridge",
+  "name_ko": "원레그 글루트 브리지",
+  "aliases": ["single-leg bridge", "한발 브릿지", "원레그 힙 브릿지"],
+  "equipment": "bodyweight",
+  "movement_pattern": "hinge",
+  "load_type": "bodyweight",
+  "volume_factor": 2,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

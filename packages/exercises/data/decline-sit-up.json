@@ -1,0 +1,13 @@
+{
+  "id": "decline-sit-up",
+  "name_en": "Decline Sit-Up",
+  "name_ko": "디클라인 싯업",
+  "aliases": ["디클라인 윗몸일으키기"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

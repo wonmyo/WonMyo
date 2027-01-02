@@ -1,0 +1,13 @@
+{
+  "id": "machine-calf-raise",
+  "name_en": "Machine Calf Raise",
+  "name_ko": "머신 카프레이즈",
+  "aliases": ["standing calf raise", "스탠딩 카프레이즈", "카프 레이즈", "종아리 머신"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

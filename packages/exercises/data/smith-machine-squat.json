@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-squat",
+  "name_en": "Smith Machine Squat",
+  "name_ko": "스미스머신 스쿼트",
+  "aliases": ["smith squat", "스미스 스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

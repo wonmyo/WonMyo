@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-romanian-deadlift",
+  "name_en": "Dumbbell Romanian Deadlift",
+  "name_ko": "덤벨 루마니안 데드리프트",
+  "aliases": ["dumbbell rdl", "덤벨 루마니안 데드"],
+  "equipment": "dumbbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

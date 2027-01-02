@@ -1,0 +1,19 @@
+{
+  "id": "barbell-overhead-press",
+  "name_en": "Barbell Overhead Press",
+  "name_ko": "바벨 오버헤드프레스",
+  "aliases": [
+    "ohp",
+    "military press",
+    "barbell shoulder press",
+    "밀리터리 프레스",
+    "바벨 숄더프레스"
+  ],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

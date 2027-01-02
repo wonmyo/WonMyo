@@ -1,0 +1,13 @@
+{
+  "id": "lying-leg-curl",
+  "name_en": "Lying Leg Curl",
+  "name_ko": "라잉 레그컬",
+  "aliases": ["prone leg curl", "레그컬", "라잉 레그 컬"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

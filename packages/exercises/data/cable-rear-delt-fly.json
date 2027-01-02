@@ -1,0 +1,13 @@
+{
+  "id": "cable-rear-delt-fly",
+  "name_en": "Cable Rear Delt Fly",
+  "name_ko": "케이블 리어 델트 플라이",
+  "aliases": ["cable reverse fly", "케이블 리버스 플라이"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["rear-delts"],
+  "secondary_muscles": ["upper-back"],
+  "is_deprecated": false
+}

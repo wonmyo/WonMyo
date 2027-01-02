@@ -1,0 +1,13 @@
+{
+  "id": "cable-pull-through",
+  "name_en": "Cable Pull-Through",
+  "name_ko": "케이블 풀스루",
+  "aliases": ["케이블 풀 쓰루"],
+  "equipment": "cable",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

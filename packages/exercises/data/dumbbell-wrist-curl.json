@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-wrist-curl",
+  "name_en": "Dumbbell Wrist Curl",
+  "name_ko": "덤벨 리스트 컬",
+  "aliases": ["덤벨 손목 컬"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["forearms"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

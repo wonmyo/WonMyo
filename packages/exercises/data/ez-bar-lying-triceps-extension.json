@@ -1,0 +1,13 @@
+{
+  "id": "ez-bar-lying-triceps-extension",
+  "name_en": "EZ-Bar Lying Triceps Extension",
+  "name_ko": "이지바 라잉 트라이셉스 익스텐션",
+  "aliases": ["skull crusher", "스컬 크러셔", "라잉 익스텐션"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

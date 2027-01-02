@@ -1,0 +1,13 @@
+{
+  "id": "barbell-deadlift",
+  "name_en": "Barbell Deadlift",
+  "name_ko": "바벨 데드리프트",
+  "aliases": ["deadlift", "conventional deadlift", "데드", "컨벤셔널 데드리프트"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "hamstrings", "lower-back"],
+  "secondary_muscles": ["quads"],
+  "is_deprecated": false
+}

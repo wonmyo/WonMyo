@@ -1,0 +1,13 @@
+{
+  "id": "kettlebell-swing",
+  "name_en": "Kettlebell Swing",
+  "name_ko": "케틀벨 스윙",
+  "aliases": ["kb swing", "스윙"],
+  "equipment": "other",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "hamstrings"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

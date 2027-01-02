@@ -1,0 +1,13 @@
+{
+  "id": "machine-shoulder-press",
+  "name_en": "Machine Shoulder Press",
+  "name_ko": "머신 숄더프레스",
+  "aliases": ["숄더프레스 머신", "어깨 프레스"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

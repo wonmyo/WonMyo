@@ -8,6 +8,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
+    "generate": "node scripts/generate.ts",
     "lint": "eslint .",
     "typecheck": "tsc",
     "test": "vitest run"

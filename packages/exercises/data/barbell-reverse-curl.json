@@ -1,0 +1,13 @@
+{
+  "id": "barbell-reverse-curl",
+  "name_en": "Barbell Reverse Curl",
+  "name_ko": "바벨 리버스 컬",
+  "aliases": ["overhand curl", "리버스 컬"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["forearms"],
+  "secondary_muscles": ["biceps"],
+  "is_deprecated": false
+}

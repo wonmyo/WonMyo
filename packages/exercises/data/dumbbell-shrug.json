@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-shrug",
+  "name_en": "Dumbbell Shrug",
+  "name_ko": "덤벨 슈러그",
+  "aliases": ["덤벨 쉬러그"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["traps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-hip-thrust",
+  "name_en": "Smith Machine Hip Thrust",
+  "name_ko": "스미스머신 힙쓰러스트",
+  "aliases": ["smith hip thrust", "스미스 힙 스러스트"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cable-wood-chop",
+  "name_en": "Cable Wood Chop",
+  "name_ko": "케이블 우드찹",
+  "aliases": ["woodchopper", "우드 찹", "케이블 우드초퍼"],
+  "equipment": "cable",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["obliques"],
+  "secondary_muscles": ["abs"],
+  "is_deprecated": false
+}

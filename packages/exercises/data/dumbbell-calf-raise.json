@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-calf-raise",
+  "name_en": "Dumbbell Calf Raise",
+  "name_ko": "덤벨 카프레이즈",
+  "aliases": ["덤벨 카프 레이즈"],
+  "equipment": "dumbbell",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

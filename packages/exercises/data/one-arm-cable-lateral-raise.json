@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-cable-lateral-raise",
+  "name_en": "One-Arm Cable Lateral Raise",
+  "name_ko": "원암 케이블 래터럴 레이즈",
+  "aliases": ["cable side raise", "케이블 사레레", "케이블 사이드 래터럴 레이즈"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["side-delts"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

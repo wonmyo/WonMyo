@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-arnold-press",
+  "name_en": "Dumbbell Arnold Press",
+  "name_ko": "덤벨 아놀드 프레스",
+  "aliases": ["아놀드 프레스"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

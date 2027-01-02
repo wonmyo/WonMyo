@@ -1,0 +1,13 @@
+{
+  "id": "machine-hip-abduction",
+  "name_en": "Machine Hip Abduction",
+  "name_ko": "머신 힙 어브덕션",
+  "aliases": ["abductor machine", "outer thigh", "아웃싸이", "아웃 타이"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["abductors"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

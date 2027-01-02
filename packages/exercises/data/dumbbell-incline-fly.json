@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-incline-fly",
+  "name_en": "Dumbbell Incline Fly",
+  "name_ko": "덤벨 인클라인 플라이",
+  "aliases": ["incline flye", "인클라인 플라이"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

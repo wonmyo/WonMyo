@@ -1,0 +1,13 @@
+{
+  "id": "bench-dip",
+  "name_en": "Bench Dip",
+  "name_ko": "벤치 딥스",
+  "aliases": ["triceps bench dip", "의자 딥스"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": ["chest", "front-delts"],
+  "is_deprecated": false
+}

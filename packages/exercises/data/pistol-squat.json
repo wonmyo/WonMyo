@@ -1,0 +1,13 @@
+{
+  "id": "pistol-squat",
+  "name_en": "Pistol Squat",
+  "name_ko": "피스톨 스쿼트",
+  "aliases": ["one-leg squat", "single-leg squat", "한발 스쿼트"],
+  "equipment": "bodyweight",
+  "movement_pattern": "squat",
+  "load_type": "bodyweight",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "cable-shrug",
+  "name_en": "Cable Shrug",
+  "name_ko": "케이블 슈러그",
+  "aliases": ["케이블 쉬러그"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["traps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

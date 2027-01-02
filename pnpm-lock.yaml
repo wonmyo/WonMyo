@@ -183,6 +183,12 @@ settings:
 
 catalogs:
   default:
+    '@types/better-sqlite3':
+      specifier: ^7.6.13
+      version: 7.6.13
+    better-sqlite3:
+      specifier: ^13.2.0
+      version: 13.2.0
     drizzle-orm:
       specifier: ^0.45.4
       version: 0.45.4
@@ -291,6 +297,9 @@ importers:
       '@testing-library/react-native':
         specifier: ^14.2.0
         version: 14.2.0(jest@30.5.2(@types/node@26.6.12)(supports-color@7.2.0))(react-native@0.88.2(@babel/core@7.29.21(supports-color@7.2.0))(@react-native/metro-config@0.88.2(@babel/core@7.29.21(supports-color@7.2.0))(supports-color@7.2.0))(@types/react@19.3.4)(react@19.3.0)(supports-color@7.2.0))(react@19.3.0)(test-renderer@1.3.4(@types/react@19.3.4)(react@19.3.0))
+      '@types/better-sqlite3':
+        specifier: 'catalog:'
+        version: 7.6.13
       '@types/jest':
         specifier: 30.0.0
         version: 30.0.0
@@ -300,6 +309,9 @@ importers:
       '@wonmyo/config':
         specifier: workspace:*
         version: link:../../packages/config
+      better-sqlite3:
+        specifier: 'catalog:'
+        version: 13.2.0
       eslint:
         specifier: 'catalog:'
         version: 9.39.5(supports-color@7.2.0)
@@ -357,7 +369,7 @@ importers:
         version: link:../core
     devDependencies:
       '@types/better-sqlite3':
-        specifier: ^7.6.13
+        specifier: 'catalog:'
         version: 7.6.13
       '@types/node':
         specifier: ^26.6.12
@@ -366,7 +378,7 @@ importers:
         specifier: workspace:*
         version: link:../config
       better-sqlite3:
-        specifier: ^13.2.0
+        specifier: 'catalog:'
         version: 13.2.0
       drizzle-kit:
         specifier: ^0.31.11

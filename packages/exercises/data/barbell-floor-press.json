@@ -1,0 +1,13 @@
+{
+  "id": "barbell-floor-press",
+  "name_en": "Barbell Floor Press",
+  "name_ko": "바벨 플로어 프레스",
+  "aliases": ["플로어 프레스"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest", "triceps"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

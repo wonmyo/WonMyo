@@ -1,0 +1,13 @@
+{
+  "id": "bodyweight-bulgarian-split-squat",
+  "name_en": "Bodyweight Bulgarian Split Squat",
+  "name_ko": "맨몸 불가리안 스플릿 스쿼트",
+  "aliases": ["맨몸 불가리안"],
+  "equipment": "bodyweight",
+  "movement_pattern": "squat",
+  "load_type": "bodyweight",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

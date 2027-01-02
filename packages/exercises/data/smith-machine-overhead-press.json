@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-overhead-press",
+  "name_en": "Smith Machine Overhead Press",
+  "name_ko": "스미스머신 오버헤드프레스",
+  "aliases": ["smith shoulder press", "스미스 숄더프레스", "스미스 밀리터리 프레스"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

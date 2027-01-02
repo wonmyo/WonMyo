@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-lying-triceps-extension",
+  "name_en": "Dumbbell Lying Triceps Extension",
+  "name_ko": "덤벨 라잉 트라이셉스 익스텐션",
+  "aliases": ["dumbbell skull crusher", "덤벨 스컬 크러셔"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

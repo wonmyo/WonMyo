@@ -1,0 +1,13 @@
+{
+  "id": "bicycle-crunch",
+  "name_en": "Bicycle Crunch",
+  "name_ko": "바이시클 크런치",
+  "aliases": ["자전거 크런치"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs", "obliques"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

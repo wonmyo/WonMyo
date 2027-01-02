@@ -1,0 +1,13 @@
+{
+  "id": "cable-fly",
+  "name_en": "Cable Fly",
+  "name_ko": "케이블 플라이",
+  "aliases": ["cable crossover", "케이블 크로스오버"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

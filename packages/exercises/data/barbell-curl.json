@@ -1,0 +1,13 @@
+{
+  "id": "barbell-curl",
+  "name_en": "Barbell Curl",
+  "name_ko": "바벨 컬",
+  "aliases": ["biceps curl", "이두 컬", "바벨 이두컬"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

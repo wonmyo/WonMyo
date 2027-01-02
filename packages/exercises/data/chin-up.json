@@ -1,0 +1,13 @@
+{
+  "id": "chin-up",
+  "name_en": "Chin-Up",
+  "name_ko": "친업",
+  "aliases": ["underhand pull-up", "언더그립 턱걸이", "언더그립 풀업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "pull",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "biceps"],
+  "secondary_muscles": ["upper-back"],
+  "is_deprecated": false
+}

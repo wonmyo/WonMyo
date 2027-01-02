@@ -1,0 +1,13 @@
+{
+  "id": "barbell-push-press",
+  "name_en": "Barbell Push Press",
+  "name_ko": "바벨 푸시프레스",
+  "aliases": ["푸쉬프레스"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps", "quads"],
+  "is_deprecated": false
+}

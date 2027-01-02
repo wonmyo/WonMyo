@@ -1,0 +1,13 @@
+{
+  "id": "barbell-power-clean",
+  "name_en": "Barbell Power Clean",
+  "name_ko": "바벨 파워클린",
+  "aliases": ["clean", "파워 클린"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "hamstrings", "quads"],
+  "secondary_muscles": ["traps", "lower-back"],
+  "is_deprecated": false
+}

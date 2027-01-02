@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-side-bend",
+  "name_en": "Dumbbell Side Bend",
+  "name_ko": "덤벨 사이드 벤드",
+  "aliases": ["side bend", "사이드 밴드", "옆구리 운동"],
+  "equipment": "dumbbell",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["obliques"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "one-leg-dumbbell-romanian-deadlift",
+  "name_en": "One-Leg Dumbbell Romanian Deadlift",
+  "name_ko": "원레그 덤벨 루마니안 데드리프트",
+  "aliases": ["single-leg rdl", "싱글 레그 데드리프트", "한발 데드리프트"],
+  "equipment": "dumbbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

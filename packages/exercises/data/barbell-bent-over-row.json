@@ -1,0 +1,13 @@
+{
+  "id": "barbell-bent-over-row",
+  "name_en": "Barbell Bent-Over Row",
+  "name_ko": "바벨 벤트오버 로우",
+  "aliases": ["barbell row", "바벨 로우"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

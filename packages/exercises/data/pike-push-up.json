@@ -1,0 +1,13 @@
+{
+  "id": "pike-push-up",
+  "name_en": "Pike Push-Up",
+  "name_ko": "파이크 푸시업",
+  "aliases": ["파이크 푸쉬업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

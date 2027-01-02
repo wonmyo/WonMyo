@@ -1,0 +1,13 @@
+{
+  "id": "nordic-hamstring-curl",
+  "name_en": "Nordic Hamstring Curl",
+  "name_ko": "노르딕 햄스트링 컬",
+  "aliases": ["nordic curl", "노르딕 컬"],
+  "equipment": "bodyweight",
+  "movement_pattern": "hinge",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

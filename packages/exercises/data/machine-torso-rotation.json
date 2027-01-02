@@ -1,0 +1,13 @@
+{
+  "id": "machine-torso-rotation",
+  "name_en": "Machine Torso Rotation",
+  "name_ko": "머신 토르소 로테이션",
+  "aliases": ["rotary torso", "로터리 토르소"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["obliques"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

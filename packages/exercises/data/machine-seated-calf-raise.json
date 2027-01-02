@@ -1,0 +1,13 @@
+{
+  "id": "machine-seated-calf-raise",
+  "name_en": "Machine Seated Calf Raise",
+  "name_ko": "머신 시티드 카프레이즈",
+  "aliases": ["seated calf raise", "시티드 카프레이즈"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

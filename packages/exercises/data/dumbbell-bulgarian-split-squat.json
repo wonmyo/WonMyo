@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-bulgarian-split-squat",
+  "name_en": "Dumbbell Bulgarian Split Squat",
+  "name_ko": "덤벨 불가리안 스플릿 스쿼트",
+  "aliases": ["bulgarian", "rear-foot-elevated split squat", "불가리안", "덤벨 불가리안"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 4,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "barbell-bulgarian-split-squat",
+  "name_en": "Barbell Bulgarian Split Squat",
+  "name_ko": "바벨 불가리안 스플릿 스쿼트",
+  "aliases": ["rear-foot-elevated split squat", "바벨 불가리안"],
+  "equipment": "barbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

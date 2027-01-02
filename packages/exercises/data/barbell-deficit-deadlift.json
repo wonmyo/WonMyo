@@ -1,0 +1,13 @@
+{
+  "id": "barbell-deficit-deadlift",
+  "name_en": "Barbell Deficit Deadlift",
+  "name_ko": "바벨 데피싯 데드리프트",
+  "aliases": ["데피싯 데드"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "hamstrings", "lower-back"],
+  "secondary_muscles": ["quads"],
+  "is_deprecated": false
+}

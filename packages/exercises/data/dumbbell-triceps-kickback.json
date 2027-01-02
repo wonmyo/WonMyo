@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-triceps-kickback",
+  "name_en": "Dumbbell Triceps Kickback",
+  "name_ko": "덤벨 트라이셉스 킥백",
+  "aliases": ["덤벨 킥백", "삼두 킥백"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,19 @@
+{
+  "id": "dumbbell-rear-delt-fly",
+  "name_en": "Dumbbell Rear Delt Fly",
+  "name_ko": "덤벨 리어 델트 플라이",
+  "aliases": [
+    "bent-over lateral raise",
+    "reverse fly",
+    "벤트오버 래터럴 레이즈",
+    "리버스 플라이",
+    "후면 삼각근"
+  ],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["rear-delts"],
+  "secondary_muscles": ["upper-back"],
+  "is_deprecated": false
+}

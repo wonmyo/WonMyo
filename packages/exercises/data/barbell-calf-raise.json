@@ -1,0 +1,13 @@
+{
+  "id": "barbell-calf-raise",
+  "name_en": "Barbell Calf Raise",
+  "name_ko": "바벨 카프레이즈",
+  "aliases": ["바벨 카프 레이즈"],
+  "equipment": "barbell",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-cable-curl",
+  "name_en": "One-Arm Cable Curl",
+  "name_ko": "원암 케이블 컬",
+  "aliases": ["single-arm cable curl", "bayesian curl", "베이지안 컬"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

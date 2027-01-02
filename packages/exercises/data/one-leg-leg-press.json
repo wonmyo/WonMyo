@@ -1,0 +1,13 @@
+{
+  "id": "one-leg-leg-press",
+  "name_en": "One-Leg Leg Press",
+  "name_ko": "원레그 레그프레스",
+  "aliases": ["single-leg leg press", "한발 레그프레스"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

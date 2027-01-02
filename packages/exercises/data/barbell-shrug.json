@@ -1,0 +1,13 @@
+{
+  "id": "barbell-shrug",
+  "name_en": "Barbell Shrug",
+  "name_ko": "바벨 슈러그",
+  "aliases": ["바벨 쉬러그"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["traps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

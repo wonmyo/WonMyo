@@ -1,0 +1,13 @@
+{
+  "id": "lying-leg-raise",
+  "name_en": "Lying Leg Raise",
+  "name_ko": "라잉 레그레이즈",
+  "aliases": ["leg raise", "레그레이즈", "누워서 다리 들기"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

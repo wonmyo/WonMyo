@@ -1,7 +1,7 @@
 # Design: Exercise Library
 
 - **Status**: Draft
-- **Last updated**: 2027-01-01
+- **Last updated**: 2027-01-02
 - **Related**: [FEATURES.md §2](../FEATURES.md#2-exercise-library),
   [data-model.md](data-model.md),
   [calculations.md](calculations.md),
@@ -145,8 +145,10 @@ match [data-model.md](data-model.md).
 }
 ```
 
-The build validates all files with a Zod schema from `packages/core` and
-produces one typed module with a dataset version.
+The tests validate all files with a Zod schema from `packages/core`. After
+adding a file, `pnpm --filter @wonmyo/exercises generate` lists it in the module
+that the app loads; a test fails if this was forgotten. The dataset version is
+computed from the content, so nobody has to raise a number.
 
 ### 5.1 Slugs
 
@@ -191,8 +193,9 @@ differences, such as a slightly wider grip, belong in the notes.
 
 ## 6. Initial library
 
-About **150 exercises** for the MVP: the common exercises for every muscle and
-every kind of equipment. This sample shows how the rules are applied and serves
+**190 exercises** for the MVP: the common exercises for every muscle and every
+kind of equipment. Their mappings are a first draft that still needs a review by
+someone with training knowledge (E6). This sample shows how the rules are applied and serves
 as the reference for reviews.
 
 | Slug | Korean | Primary | Secondary | `load_type` | Factor |
@@ -223,7 +226,8 @@ as the reference for reviews.
 
 The app compares the bundled dataset version with the last one it applied. If
 they differ, it updates the built-in rows in one transaction at launch. Custom
-exercises and user preferences are never touched.
+exercises and user preferences are never touched. The applied version is kept in
+SQLite's `user_version`, so it is saved in the same transaction.
 
 | Change after release | Allowed? |
 |---|---|
@@ -263,8 +267,9 @@ name in the other language.
   and spaces and hyphens are removed. "벤치 프레스" finds "벤치프레스", and
   "pullup" finds "Pull-Up".
 - All typed words must match, in any order.
-- Order: names starting with the search text, then other matches. Within each
-  group, recently used exercises come first.
+- Order: exercises with a name or alias starting with the search text, then other
+  matches. Within each group, recently used exercises come first, then the
+  alphabet of the app language.
 - Filters: muscle and equipment. Several values of one filter mean "or"; the
   two filters together mean "and". The muscle filter looks at primary muscles,
   then lists secondary matches below.

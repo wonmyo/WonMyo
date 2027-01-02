@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-lateral-raise",
+  "name_en": "Dumbbell Lateral Raise",
+  "name_ko": "덤벨 래터럴 레이즈",
+  "aliases": ["side raise", "side lateral raise", "사레레", "사이드 래터럴 레이즈"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["side-delts"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

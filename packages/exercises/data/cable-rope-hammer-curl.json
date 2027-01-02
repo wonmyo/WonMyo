@@ -1,0 +1,13 @@
+{
+  "id": "cable-rope-hammer-curl",
+  "name_en": "Cable Rope Hammer Curl",
+  "name_ko": "케이블 로프 해머 컬",
+  "aliases": ["rope curl", "로프 해머컬", "케이블 해머컬"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["biceps", "forearms"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

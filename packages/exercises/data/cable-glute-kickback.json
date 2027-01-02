@@ -1,0 +1,13 @@
+{
+  "id": "cable-glute-kickback",
+  "name_en": "Cable Glute Kickback",
+  "name_ko": "케이블 글루트 킥백",
+  "aliases": ["cable kickback", "케이블 힙 킥백", "케이블 킥백"],
+  "equipment": "cable",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

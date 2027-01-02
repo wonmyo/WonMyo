@@ -1,3 +1,5 @@
+import type { MuscleEntry } from '@wonmyo/core';
+
 /** The closed list of muscles, see docs/design/exercise-library.md §3. */
 export const muscles = [
   { id: 'chest', name_en: 'Chest', name_ko: '가슴', region: 'upper', body_side: 'front' },
@@ -55,7 +57,7 @@ export const muscles = [
   { id: 'adductors', name_en: 'Adductors', name_ko: '내전근', region: 'lower', body_side: 'front' },
   { id: 'abductors', name_en: 'Abductors', name_ko: '외전근', region: 'lower', body_side: 'back' },
   { id: 'calves', name_en: 'Calves', name_ko: '종아리', region: 'lower', body_side: 'both' },
-] as const;
+] as const satisfies readonly MuscleEntry[];
 
 export type Muscle = (typeof muscles)[number];
 export type MuscleId = Muscle['id'];

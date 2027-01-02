@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-squat",
+  "name_en": "Dumbbell Squat",
+  "name_ko": "덤벨 스쿼트",
+  "aliases": ["two dumbbell squat", "투 덤벨 스쿼트"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

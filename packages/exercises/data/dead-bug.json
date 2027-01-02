@@ -1,0 +1,13 @@
+{
+  "id": "dead-bug",
+  "name_en": "Dead Bug",
+  "name_ko": "데드버그",
+  "aliases": ["데드 버그"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-split-squat",
+  "name_en": "Smith Machine Split Squat",
+  "name_ko": "스미스머신 스플릿 스쿼트",
+  "aliases": ["smith lunge", "스미스 런지", "스미스 스플릿 스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

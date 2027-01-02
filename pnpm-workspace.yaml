@@ -4,6 +4,8 @@ packages:
 
 # One version for everything that several packages use.
 catalog:
+  '@types/better-sqlite3': ^7.6.13
+  better-sqlite3: ^13.2.0
   drizzle-orm: ^0.45.4
   eslint: ^9.39.5
   prettier: ^3.10.3

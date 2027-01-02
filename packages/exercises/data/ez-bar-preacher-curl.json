@@ -1,0 +1,13 @@
+{
+  "id": "ez-bar-preacher-curl",
+  "name_en": "EZ-Bar Preacher Curl",
+  "name_ko": "이지바 프리처 컬",
+  "aliases": ["preacher curl", "프리쳐 컬", "프리처 컬"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

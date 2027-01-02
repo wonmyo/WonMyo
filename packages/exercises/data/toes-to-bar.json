@@ -1,0 +1,13 @@
+{
+  "id": "toes-to-bar",
+  "name_en": "Toes-to-Bar",
+  "name_ko": "토즈투바",
+  "aliases": ["t2b", "토투바"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "leg-press",
+  "name_en": "Leg Press",
+  "name_ko": "레그프레스",
+  "aliases": ["레그 프레스", "파워 레그프레스"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

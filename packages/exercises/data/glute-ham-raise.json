@@ -1,0 +1,13 @@
+{
+  "id": "glute-ham-raise",
+  "name_en": "Glute-Ham Raise",
+  "name_ko": "글루트 햄 레이즈",
+  "aliases": ["ghr", "ghd", "글루트햄 레이즈"],
+  "equipment": "bodyweight",
+  "movement_pattern": "hinge",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings"],
+  "secondary_muscles": ["glutes"],
+  "is_deprecated": false
+}

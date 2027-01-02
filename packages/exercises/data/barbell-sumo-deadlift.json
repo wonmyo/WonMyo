@@ -1,0 +1,13 @@
+{
+  "id": "barbell-sumo-deadlift",
+  "name_en": "Barbell Sumo Deadlift",
+  "name_ko": "바벨 스모 데드리프트",
+  "aliases": ["스모 데드", "스모 데드리프트"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "quads"],
+  "secondary_muscles": ["adductors", "hamstrings", "lower-back"],
+  "is_deprecated": false
+}

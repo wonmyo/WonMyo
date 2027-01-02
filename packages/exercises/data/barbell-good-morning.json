@@ -1,0 +1,13 @@
+{
+  "id": "barbell-good-morning",
+  "name_en": "Barbell Good Morning",
+  "name_ko": "바벨 굿모닝",
+  "aliases": ["굿모닝 엑서사이즈"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

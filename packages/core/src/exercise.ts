@@ -1,9 +1,18 @@
 import { z } from 'zod';
 
-import { Equipment, LoadType, MovementPattern, VolumeFactor } from './enums';
+import { BodyRegion, BodySide, Equipment, LoadType, MovementPattern, VolumeFactor } from './enums';
 
 /** Lowercase ASCII words joined by `-`, see ADR 0006. */
 export const Slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+
+/** One muscle of the closed list, see docs/design/exercise-library.md §3. */
+export interface MuscleEntry {
+  id: string;
+  name_en: string;
+  name_ko: string;
+  region: BodyRegion;
+  body_side: BodySide;
+}
 
 /** One file of the built-in library, see docs/design/exercise-library.md §5. */
 export const ExerciseEntry = z

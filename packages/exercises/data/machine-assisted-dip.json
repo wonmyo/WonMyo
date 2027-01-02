@@ -1,0 +1,13 @@
+{
+  "id": "machine-assisted-dip",
+  "name_en": "Machine-Assisted Dip",
+  "name_ko": "어시스트 딥스",
+  "aliases": ["assisted dip", "어시스티드 딥스", "딥스 머신 보조"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "assisted",
+  "volume_factor": 1,
+  "primary_muscles": ["chest", "triceps"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

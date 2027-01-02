@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-reverse-lunge",
+  "name_en": "Dumbbell Reverse Lunge",
+  "name_ko": "덤벨 리버스 런지",
+  "aliases": ["백 런지", "리버스 런지"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 4,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "barbell-close-grip-bench-press",
+  "name_en": "Barbell Close-Grip Bench Press",
+  "name_ko": "바벨 클로즈그립 벤치프레스",
+  "aliases": ["narrow grip bench", "내로우 벤치프레스", "클로즈그립 벤치"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": ["chest", "front-delts"],
+  "is_deprecated": false
+}

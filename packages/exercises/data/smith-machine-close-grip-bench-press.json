@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-close-grip-bench-press",
+  "name_en": "Smith Machine Close-Grip Bench Press",
+  "name_ko": "스미스머신 클로즈그립 벤치프레스",
+  "aliases": ["smith close-grip bench", "스미스 클로즈그립 벤치"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": ["chest", "front-delts"],
+  "is_deprecated": false
+}

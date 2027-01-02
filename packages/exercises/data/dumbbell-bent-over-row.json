@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-bent-over-row",
+  "name_en": "Dumbbell Bent-Over Row",
+  "name_ko": "덤벨 벤트오버 로우",
+  "aliases": ["two-arm dumbbell row", "투암 덤벨 로우"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

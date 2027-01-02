@@ -1,0 +1,13 @@
+{
+  "id": "machine-hip-adduction",
+  "name_en": "Machine Hip Adduction",
+  "name_ko": "머신 힙 어덕션",
+  "aliases": ["adductor machine", "inner thigh", "이너싸이", "이너 타이"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["adductors"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

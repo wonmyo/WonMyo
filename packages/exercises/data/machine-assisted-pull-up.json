@@ -1,0 +1,13 @@
+{
+  "id": "machine-assisted-pull-up",
+  "name_en": "Machine-Assisted Pull-Up",
+  "name_ko": "어시스트 풀업",
+  "aliases": ["assisted pull-up", "어시스티드 풀업", "어시스트 턱걸이"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "assisted",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": ["biceps", "upper-back"],
+  "is_deprecated": false
+}

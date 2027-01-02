@@ -1,0 +1,13 @@
+{
+  "id": "russian-twist",
+  "name_en": "Russian Twist",
+  "name_ko": "러시안 트위스트",
+  "aliases": ["트위스트"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["obliques"],
+  "secondary_muscles": ["abs"],
+  "is_deprecated": false
+}

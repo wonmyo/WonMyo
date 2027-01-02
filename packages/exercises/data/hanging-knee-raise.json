@@ -1,0 +1,13 @@
+{
+  "id": "hanging-knee-raise",
+  "name_en": "Hanging Knee Raise",
+  "name_ko": "행잉 니레이즈",
+  "aliases": ["captain's chair", "니레이즈"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

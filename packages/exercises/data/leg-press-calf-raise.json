@@ -1,0 +1,13 @@
+{
+  "id": "leg-press-calf-raise",
+  "name_en": "Leg Press Calf Raise",
+  "name_ko": "레그프레스 카프레이즈",
+  "aliases": ["calf press", "카프 프레스"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

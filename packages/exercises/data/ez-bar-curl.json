@@ -1,0 +1,13 @@
+{
+  "id": "ez-bar-curl",
+  "name_en": "EZ-Bar Curl",
+  "name_ko": "이지바 컬",
+  "aliases": ["ez curl", "이지바 이두컬", "ez바 컬"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

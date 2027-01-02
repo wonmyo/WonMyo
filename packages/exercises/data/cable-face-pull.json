@@ -1,0 +1,13 @@
+{
+  "id": "cable-face-pull",
+  "name_en": "Cable Face Pull",
+  "name_ko": "케이블 페이스풀",
+  "aliases": ["face pull", "페이스 풀"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["rear-delts"],
+  "secondary_muscles": ["upper-back"],
+  "is_deprecated": false
+}

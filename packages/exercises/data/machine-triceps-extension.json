@@ -1,0 +1,13 @@
+{
+  "id": "machine-triceps-extension",
+  "name_en": "Machine Triceps Extension",
+  "name_ko": "머신 트라이셉스 익스텐션",
+  "aliases": ["삼두 머신", "암 익스텐션"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-shoulder-press",
+  "name_en": "Dumbbell Shoulder Press",
+  "name_ko": "덤벨 숄더프레스",
+  "aliases": ["dumbbell overhead press", "덤벨 오버헤드프레스", "덤벨 어깨 프레스"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

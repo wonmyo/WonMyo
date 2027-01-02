@@ -1,0 +1,13 @@
+{
+  "id": "machine-chest-press",
+  "name_en": "Machine Chest Press",
+  "name_ko": "머신 체스트프레스",
+  "aliases": ["chest press", "seated chest press", "체스트 프레스", "가슴 프레스"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

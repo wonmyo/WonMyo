@@ -1,0 +1,13 @@
+{
+  "id": "band-assisted-pull-up",
+  "name_en": "Band-Assisted Pull-Up",
+  "name_ko": "밴드 풀업",
+  "aliases": ["band pull-up", "밴드 턱걸이", "밴드 어시스트 풀업"],
+  "equipment": "other",
+  "movement_pattern": "pull",
+  "load_type": "assisted",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": ["biceps", "upper-back"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-romanian-deadlift",
+  "name_en": "Smith Machine Romanian Deadlift",
+  "name_ko": "스미스머신 루마니안 데드리프트",
+  "aliases": ["smith rdl", "스미스 루마니안 데드"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

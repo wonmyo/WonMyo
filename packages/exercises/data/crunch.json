@@ -1,0 +1,13 @@
+{
+  "id": "crunch",
+  "name_en": "Crunch",
+  "name_ko": "크런치",
+  "aliases": ["ab crunch", "복근 크런치"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

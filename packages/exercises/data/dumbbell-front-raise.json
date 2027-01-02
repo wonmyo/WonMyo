@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-front-raise",
+  "name_en": "Dumbbell Front Raise",
+  "name_ko": "덤벨 프론트 레이즈",
+  "aliases": ["프론트 레이즈", "전면 레이즈"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

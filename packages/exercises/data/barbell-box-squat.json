@@ -1,0 +1,13 @@
+{
+  "id": "barbell-box-squat",
+  "name_en": "Barbell Box Squat",
+  "name_ko": "바벨 박스 스쿼트",
+  "aliases": ["박스 스쿼트"],
+  "equipment": "barbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors", "lower-back"],
+  "is_deprecated": false
+}

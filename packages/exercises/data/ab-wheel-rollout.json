@@ -1,0 +1,13 @@
+{
+  "id": "ab-wheel-rollout",
+  "name_en": "Ab Wheel Rollout",
+  "name_ko": "앱휠 롤아웃",
+  "aliases": ["ab roller", "ab rollout", "ab 슬라이드", "복근 롤러"],
+  "equipment": "other",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

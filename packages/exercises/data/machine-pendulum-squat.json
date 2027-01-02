@@ -1,0 +1,13 @@
+{
+  "id": "machine-pendulum-squat",
+  "name_en": "Machine Pendulum Squat",
+  "name_ko": "머신 펜듈럼 스쿼트",
+  "aliases": ["pendulum squat", "펜듈럼 스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads"],
+  "secondary_muscles": ["glutes", "adductors"],
+  "is_deprecated": false
+}

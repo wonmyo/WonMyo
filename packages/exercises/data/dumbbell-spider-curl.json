@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-spider-curl",
+  "name_en": "Dumbbell Spider Curl",
+  "name_ko": "덤벨 스파이더 컬",
+  "aliases": ["스파이더 컬"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

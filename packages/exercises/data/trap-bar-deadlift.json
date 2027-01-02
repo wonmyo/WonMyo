@@ -1,0 +1,13 @@
+{
+  "id": "trap-bar-deadlift",
+  "name_en": "Trap Bar Deadlift",
+  "name_ko": "트랩바 데드리프트",
+  "aliases": ["hex bar deadlift", "헥스바 데드리프트"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "quads"],
+  "secondary_muscles": ["hamstrings", "lower-back"],
+  "is_deprecated": false
+}

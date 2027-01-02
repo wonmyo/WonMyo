@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-dumbbell-row",
+  "name_en": "One-Arm Dumbbell Row",
+  "name_ko": "원암 덤벨 로우",
+  "aliases": ["dumbbell row", "single-arm row", "덤벨 로우"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

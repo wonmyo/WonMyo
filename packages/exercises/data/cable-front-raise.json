@@ -1,0 +1,13 @@
+{
+  "id": "cable-front-raise",
+  "name_en": "Cable Front Raise",
+  "name_ko": "케이블 프론트 레이즈",
+  "aliases": ["케이블 전면 레이즈"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

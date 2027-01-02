@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-deadlift",
+  "name_en": "Dumbbell Deadlift",
+  "name_ko": "덤벨 데드리프트",
+  "aliases": ["덤벨 데드"],
+  "equipment": "dumbbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["glutes", "hamstrings", "lower-back"],
+  "secondary_muscles": ["quads"],
+  "is_deprecated": false
+}

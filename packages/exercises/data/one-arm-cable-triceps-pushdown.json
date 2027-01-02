@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-cable-triceps-pushdown",
+  "name_en": "One-Arm Cable Triceps Pushdown",
+  "name_ko": "원암 케이블 트라이셉스 푸시다운",
+  "aliases": ["single-arm pushdown", "원암 푸시다운", "원암 푸쉬다운"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

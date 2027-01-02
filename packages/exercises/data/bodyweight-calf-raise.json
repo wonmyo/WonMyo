@@ -1,0 +1,13 @@
+{
+  "id": "bodyweight-calf-raise",
+  "name_en": "Bodyweight Calf Raise",
+  "name_ko": "맨몸 카프레이즈",
+  "aliases": ["맨몸 카프 레이즈", "까치발 들기"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["calves"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

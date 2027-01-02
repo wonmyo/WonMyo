@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-hip-thrust",
+  "name_en": "Dumbbell Hip Thrust",
+  "name_ko": "덤벨 힙쓰러스트",
+  "aliases": ["덤벨 힙 스러스트"],
+  "equipment": "dumbbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

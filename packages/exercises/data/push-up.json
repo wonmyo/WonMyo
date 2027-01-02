@@ -1,0 +1,13 @@
+{
+  "id": "push-up",
+  "name_en": "Push-Up",
+  "name_ko": "푸시업",
+  "aliases": ["press-up", "팔굽혀펴기", "푸쉬업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

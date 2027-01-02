@@ -1,0 +1,13 @@
+{
+  "id": "barbell-upright-row",
+  "name_en": "Barbell Upright Row",
+  "name_ko": "바벨 업라이트 로우",
+  "aliases": ["업라이트 로우"],
+  "equipment": "barbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["side-delts", "traps"],
+  "secondary_muscles": ["biceps", "front-delts"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-thruster",
+  "name_en": "Dumbbell Thruster",
+  "name_ko": "덤벨 쓰러스터",
+  "aliases": ["덤벨 스러스터"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes", "front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

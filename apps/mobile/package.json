@@ -38,9 +38,11 @@
   "devDependencies": {
     "@react-native/metro-config": "0.88.2",
     "@testing-library/react-native": "^14.2.0",
+    "@types/better-sqlite3": "catalog:",
     "@types/jest": "30.0.0",
     "@types/react": "~19.3.0",
     "@wonmyo/config": "workspace:*",
+    "better-sqlite3": "catalog:",
     "eslint": "catalog:",
     "eslint-config-expo": "~58.0.4",
     "jest": "~30.5.2",

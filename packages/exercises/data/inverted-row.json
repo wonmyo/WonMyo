@@ -1,0 +1,13 @@
+{
+  "id": "inverted-row",
+  "name_en": "Inverted Row",
+  "name_ko": "인버티드 로우",
+  "aliases": ["bodyweight row", "australian pull-up", "오스트레일리안 풀업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "pull",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

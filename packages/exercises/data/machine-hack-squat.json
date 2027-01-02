@@ -1,0 +1,13 @@
+{
+  "id": "machine-hack-squat",
+  "name_en": "Machine Hack Squat",
+  "name_ko": "머신 핵스쿼트",
+  "aliases": ["hack squat", "핵 스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads"],
+  "secondary_muscles": ["glutes", "adductors"],
+  "is_deprecated": false
+}

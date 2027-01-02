@@ -1,0 +1,13 @@
+{
+  "id": "barbell-romanian-deadlift",
+  "name_en": "Barbell Romanian Deadlift",
+  "name_ko": "바벨 루마니안 데드리프트",
+  "aliases": ["rdl", "루마니안 데드", "루마니안 데드리프트"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

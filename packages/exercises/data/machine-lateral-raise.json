@@ -1,0 +1,13 @@
+{
+  "id": "machine-lateral-raise",
+  "name_en": "Machine Lateral Raise",
+  "name_ko": "머신 래터럴 레이즈",
+  "aliases": ["사레레 머신", "사이드 래터럴 레이즈 머신"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["side-delts"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

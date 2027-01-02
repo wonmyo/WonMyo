@@ -1,0 +1,13 @@
+{
+  "id": "handstand-push-up",
+  "name_en": "Handstand Push-Up",
+  "name_ko": "핸드스탠드 푸시업",
+  "aliases": ["hspu", "물구나무 푸시업", "핸드스탠드 푸쉬업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["side-delts", "triceps"],
+  "is_deprecated": false
+}

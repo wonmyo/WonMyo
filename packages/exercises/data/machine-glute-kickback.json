@@ -1,0 +1,13 @@
+{
+  "id": "machine-glute-kickback",
+  "name_en": "Machine Glute Kickback",
+  "name_ko": "머신 글루트 킥백",
+  "aliases": ["glute machine", "힙 머신", "머신 킥백"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

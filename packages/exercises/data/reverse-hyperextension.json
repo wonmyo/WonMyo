@@ -1,0 +1,13 @@
+{
+  "id": "reverse-hyperextension",
+  "name_en": "Reverse Hyperextension",
+  "name_ko": "리버스 하이퍼익스텐션",
+  "aliases": ["reverse hyper", "리버스 하이퍼"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings", "lower-back"],
+  "is_deprecated": false
+}

@@ -4,7 +4,7 @@ import { basename } from 'node:path';
 import { ExerciseEntry } from '@wonmyo/core';
 import { describe, expect, test } from 'vitest';
 
-import { muscles } from './muscles';
+import { exercises, libraryVersion, muscles } from './index';
 
 // The checks of docs/design/exercise-library.md §10. The checks against
 // released slugs follow with the first release.
@@ -29,6 +29,21 @@ describe.each(files)('%s', (file) => {
     const used = [...entry.primary_muscles, ...entry.secondary_muscles];
     expect(used.filter((id) => !muscleIds.has(id))).toEqual([]);
   });
+});
+
+test('the app gets every file: if this fails, run the `generate` script', () => {
+  expect(exercises).toEqual([...files].sort().map(read));
+});
+
+test('the version is a positive number that SQLite can store', () => {
+  expect(Number.isInteger(libraryVersion)).toBe(true);
+  expect(libraryVersion).toBeGreaterThan(0);
+  expect(libraryVersion).toBeLessThan(2 ** 31);
+});
+
+test('every muscle is the primary muscle of an exercise', () => {
+  const trained = new Set(exercises.flatMap((exercise) => exercise.primary_muscles));
+  expect(muscles.filter((muscle) => !trained.has(muscle.id))).toEqual([]);
 });
 
 test.each(['name_en', 'name_ko'] as const)('no %s is used twice', (field) => {

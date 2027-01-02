@@ -1,0 +1,13 @@
+{
+  "id": "machine-belt-squat",
+  "name_en": "Machine Belt Squat",
+  "name_ko": "머신 벨트 스쿼트",
+  "aliases": ["belt squat", "벨트 스쿼트"],
+  "equipment": "machine",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

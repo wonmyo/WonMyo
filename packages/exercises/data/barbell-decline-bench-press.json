@@ -1,0 +1,13 @@
+{
+  "id": "barbell-decline-bench-press",
+  "name_en": "Barbell Decline Bench Press",
+  "name_ko": "바벨 디클라인 벤치프레스",
+  "aliases": ["decline bench", "디클라인 벤치"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "mountain-climber",
+  "name_en": "Mountain Climber",
+  "name_ko": "마운틴 클라이머",
+  "aliases": ["마운틴 클라이밍"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

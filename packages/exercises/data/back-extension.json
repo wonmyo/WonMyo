@@ -1,0 +1,13 @@
+{
+  "id": "back-extension",
+  "name_en": "Back Extension",
+  "name_ko": "백 익스텐션",
+  "aliases": ["hyperextension", "하이퍼익스텐션", "로만체어"],
+  "equipment": "bodyweight",
+  "movement_pattern": "hinge",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["lower-back"],
+  "secondary_muscles": ["glutes", "hamstrings"],
+  "is_deprecated": false
+}

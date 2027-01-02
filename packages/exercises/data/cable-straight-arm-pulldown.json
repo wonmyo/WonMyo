@@ -1,0 +1,13 @@
+{
+  "id": "cable-straight-arm-pulldown",
+  "name_en": "Cable Straight-Arm Pulldown",
+  "name_ko": "케이블 스트레이트암 풀다운",
+  "aliases": ["straight arm pushdown", "암풀다운", "스트레이트 암 풀다운"],
+  "equipment": "cable",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

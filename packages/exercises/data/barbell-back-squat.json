@@ -1,0 +1,13 @@
+{
+  "id": "barbell-back-squat",
+  "name_en": "Barbell Back Squat",
+  "name_ko": "바벨 백스쿼트",
+  "aliases": ["squat", "스쿼트", "바벨 스쿼트"],
+  "equipment": "barbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors", "lower-back"],
+  "is_deprecated": false
+}

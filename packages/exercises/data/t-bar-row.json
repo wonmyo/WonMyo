@@ -1,0 +1,13 @@
+{
+  "id": "t-bar-row",
+  "name_en": "T-Bar Row",
+  "name_ko": "티바 로우",
+  "aliases": ["t bar", "티바로우 머신"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

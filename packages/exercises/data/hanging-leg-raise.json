@@ -1,0 +1,13 @@
+{
+  "id": "hanging-leg-raise",
+  "name_en": "Hanging Leg Raise",
+  "name_ko": "행잉 레그레이즈",
+  "aliases": ["행잉 레그 레이즈", "매달려 다리 들기"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

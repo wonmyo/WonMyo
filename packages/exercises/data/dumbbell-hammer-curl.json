@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-hammer-curl",
+  "name_en": "Dumbbell Hammer Curl",
+  "name_ko": "덤벨 해머 컬",
+  "aliases": ["neutral grip curl", "해머컬"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["biceps", "forearms"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

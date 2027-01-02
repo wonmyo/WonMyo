@@ -1,0 +1,13 @@
+{
+  "id": "cable-triceps-pushdown",
+  "name_en": "Cable Triceps Pushdown",
+  "name_ko": "케이블 트라이셉스 푸시다운",
+  "aliases": ["pressdown", "푸시다운", "푸쉬다운", "프레스다운", "삼두 푸시다운"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

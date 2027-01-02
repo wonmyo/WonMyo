@@ -1,0 +1,13 @@
+{
+  "id": "dip",
+  "name_en": "Dip",
+  "name_ko": "딥스",
+  "aliases": ["parallel bar dip", "chest dip", "평행봉"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["chest", "triceps"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

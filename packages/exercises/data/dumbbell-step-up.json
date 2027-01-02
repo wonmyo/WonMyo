@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-step-up",
+  "name_en": "Dumbbell Step-Up",
+  "name_ko": "덤벨 스텝업",
+  "aliases": ["스텝 업"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 4,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

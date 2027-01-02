@@ -1,0 +1,13 @@
+{
+  "id": "v-up",
+  "name_en": "V-Up",
+  "name_ko": "브이업",
+  "aliases": ["jackknife", "잭나이프"],
+  "equipment": "bodyweight",
+  "movement_pattern": "other",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

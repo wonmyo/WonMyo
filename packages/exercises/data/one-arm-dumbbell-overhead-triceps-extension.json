@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-dumbbell-overhead-triceps-extension",
+  "name_en": "One-Arm Dumbbell Overhead Triceps Extension",
+  "name_ko": "원암 덤벨 오버헤드 트라이셉스 익스텐션",
+  "aliases": ["single-arm overhead extension", "원암 오버헤드 익스텐션"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

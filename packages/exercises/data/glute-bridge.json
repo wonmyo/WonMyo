@@ -1,0 +1,13 @@
+{
+  "id": "glute-bridge",
+  "name_en": "Glute Bridge",
+  "name_ko": "글루트 브리지",
+  "aliases": ["hip bridge", "힙 브릿지", "브릿지", "글루트 브릿지"],
+  "equipment": "bodyweight",
+  "movement_pattern": "hinge",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

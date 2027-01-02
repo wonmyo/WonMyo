@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-incline-bench-press",
+  "name_en": "Dumbbell Incline Bench Press",
+  "name_ko": "덤벨 인클라인 벤치프레스",
+  "aliases": ["incline dumbbell press", "인클라인 덤벨 프레스"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}

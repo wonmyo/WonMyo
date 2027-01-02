@@ -1,0 +1,13 @@
+{
+  "id": "neutral-grip-pull-up",
+  "name_en": "Neutral-Grip Pull-Up",
+  "name_ko": "뉴트럴그립 풀업",
+  "aliases": ["hammer grip pull-up", "뉴트럴그립 턱걸이", "패럴렐 풀업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "pull",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["lats"],
+  "secondary_muscles": ["biceps", "upper-back"],
+  "is_deprecated": false
+}

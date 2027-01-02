@@ -1,0 +1,13 @@
+{
+  "id": "cable-overhead-triceps-extension",
+  "name_en": "Cable Overhead Triceps Extension",
+  "name_ko": "케이블 오버헤드 트라이셉스 익스텐션",
+  "aliases": ["rope overhead extension", "케이블 오버헤드 익스텐션"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

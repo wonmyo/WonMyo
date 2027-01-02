@@ -1,0 +1,13 @@
+{
+  "id": "one-arm-landmine-press",
+  "name_en": "One-Arm Landmine Press",
+  "name_ko": "원암 랜드마인 프레스",
+  "aliases": ["landmine press", "랜드마인 프레스"],
+  "equipment": "barbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["front-delts"],
+  "secondary_muscles": ["chest", "triceps"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-bent-over-row",
+  "name_en": "Smith Machine Bent-Over Row",
+  "name_ko": "스미스머신 벤트오버 로우",
+  "aliases": ["smith row", "스미스 로우"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

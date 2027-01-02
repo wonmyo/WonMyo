@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-curl",
+  "name_en": "Dumbbell Curl",
+  "name_ko": "덤벨 컬",
+  "aliases": ["biceps curl", "alternating curl", "이두 컬", "덤벨 이두컬"],
+  "equipment": "dumbbell",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

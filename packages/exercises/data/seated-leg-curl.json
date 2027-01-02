@@ -1,0 +1,13 @@
+{
+  "id": "seated-leg-curl",
+  "name_en": "Seated Leg Curl",
+  "name_ko": "시티드 레그컬",
+  "aliases": ["레그컬", "시티드 레그 컬"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

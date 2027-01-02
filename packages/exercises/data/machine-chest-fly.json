@@ -1,0 +1,13 @@
+{
+  "id": "machine-chest-fly",
+  "name_en": "Machine Chest Fly",
+  "name_ko": "머신 체스트 플라이",
+  "aliases": ["pec deck", "pec fly", "butterfly", "펙덱", "펙덱 플라이", "버터플라이"],
+  "equipment": "machine",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

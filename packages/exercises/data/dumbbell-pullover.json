@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-pullover",
+  "name_en": "Dumbbell Pullover",
+  "name_ko": "덤벨 풀오버",
+  "aliases": ["pull-over", "풀오버"],
+  "equipment": "dumbbell",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["lats"],
+  "is_deprecated": false
+}

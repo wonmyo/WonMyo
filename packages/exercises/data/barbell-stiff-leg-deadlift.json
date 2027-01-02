@@ -1,0 +1,13 @@
+{
+  "id": "barbell-stiff-leg-deadlift",
+  "name_en": "Barbell Stiff-Leg Deadlift",
+  "name_ko": "바벨 스티프레그 데드리프트",
+  "aliases": ["straight-leg deadlift", "sldl", "스티프 데드리프트", "스티프 레그 데드"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["hamstrings", "glutes"],
+  "secondary_muscles": ["lower-back"],
+  "is_deprecated": false
+}

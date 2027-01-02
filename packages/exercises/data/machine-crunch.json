@@ -1,0 +1,13 @@
+{
+  "id": "machine-crunch",
+  "name_en": "Machine Crunch",
+  "name_ko": "머신 크런치",
+  "aliases": ["ab machine", "복근 머신", "업도미널 머신"],
+  "equipment": "machine",
+  "movement_pattern": "other",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["abs"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

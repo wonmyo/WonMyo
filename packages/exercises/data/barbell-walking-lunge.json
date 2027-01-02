@@ -1,0 +1,13 @@
+{
+  "id": "barbell-walking-lunge",
+  "name_en": "Barbell Walking Lunge",
+  "name_ko": "바벨 워킹 런지",
+  "aliases": ["바벨 걷는 런지"],
+  "equipment": "barbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

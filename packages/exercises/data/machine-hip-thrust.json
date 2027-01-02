@@ -1,0 +1,13 @@
+{
+  "id": "machine-hip-thrust",
+  "name_en": "Machine Hip Thrust",
+  "name_ko": "머신 힙쓰러스트",
+  "aliases": ["glute drive", "힙쓰러스트 머신", "머신 힙 스러스트"],
+  "equipment": "machine",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

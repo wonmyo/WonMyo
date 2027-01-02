@@ -1,0 +1,13 @@
+{
+  "id": "machine-high-row",
+  "name_en": "Machine High Row",
+  "name_ko": "머신 하이로우",
+  "aliases": ["하이 로우"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["lats", "upper-back"],
+  "secondary_muscles": ["biceps", "rear-delts"],
+  "is_deprecated": false
+}

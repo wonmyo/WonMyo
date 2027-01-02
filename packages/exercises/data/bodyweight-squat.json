@@ -1,0 +1,13 @@
+{
+  "id": "bodyweight-squat",
+  "name_en": "Bodyweight Squat",
+  "name_ko": "맨몸 스쿼트",
+  "aliases": ["air squat", "에어 스쿼트"],
+  "equipment": "bodyweight",
+  "movement_pattern": "squat",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

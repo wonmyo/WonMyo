@@ -1,0 +1,13 @@
+{
+  "id": "barbell-rack-pull",
+  "name_en": "Barbell Rack Pull",
+  "name_ko": "바벨 랙풀",
+  "aliases": ["block pull", "랙 풀"],
+  "equipment": "barbell",
+  "movement_pattern": "hinge",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["glutes", "lower-back"],
+  "secondary_muscles": ["hamstrings"],
+  "is_deprecated": false
+}

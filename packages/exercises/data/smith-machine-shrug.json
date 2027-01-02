@@ -1,0 +1,13 @@
+{
+  "id": "smith-machine-shrug",
+  "name_en": "Smith Machine Shrug",
+  "name_ko": "스미스머신 슈러그",
+  "aliases": ["smith shrug", "스미스 슈러그"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["traps"],
+  "secondary_muscles": [],
+  "is_deprecated": false
+}

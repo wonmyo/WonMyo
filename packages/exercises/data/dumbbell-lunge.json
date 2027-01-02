@@ -1,0 +1,13 @@
+{
+  "id": "dumbbell-lunge",
+  "name_en": "Dumbbell Lunge",
+  "name_ko": "덤벨 런지",
+  "aliases": ["forward lunge", "런지"],
+  "equipment": "dumbbell",
+  "movement_pattern": "squat",
+  "load_type": "external",
+  "volume_factor": 4,
+  "primary_muscles": ["quads", "glutes"],
+  "secondary_muscles": ["adductors"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "machine-preacher-curl",
+  "name_en": "Machine Preacher Curl",
+  "name_ko": "머신 프리처 컬",
+  "aliases": ["biceps curl machine", "암컬 머신", "머신 프리쳐 컬"],
+  "equipment": "machine",
+  "movement_pattern": "pull",
+  "load_type": "external",
+  "volume_factor": 1,
+  "primary_muscles": ["biceps"],
+  "secondary_muscles": ["forearms"],
+  "is_deprecated": false
+}

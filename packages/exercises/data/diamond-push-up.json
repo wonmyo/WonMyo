@@ -1,0 +1,13 @@
+{
+  "id": "diamond-push-up",
+  "name_en": "Diamond Push-Up",
+  "name_ko": "다이아몬드 푸시업",
+  "aliases": ["close-grip push-up", "다이아몬드 푸쉬업", "내로우 푸시업"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["triceps"],
+  "secondary_muscles": ["chest", "front-delts"],
+  "is_deprecated": false
+}

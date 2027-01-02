@@ -1,0 +1,13 @@
+{
+  "id": "cable-high-to-low-fly",
+  "name_en": "Cable High-to-Low Fly",
+  "name_ko": "케이블 하이 투 로우 플라이",
+  "aliases": ["high cable fly", "decline cable fly", "하이 케이블 플라이"],
+  "equipment": "cable",
+  "movement_pattern": "push",
+  "load_type": "external",
+  "volume_factor": 2,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts"],
+  "is_deprecated": false
+}

@@ -1,0 +1,13 @@
+{
+  "id": "decline-push-up",
+  "name_en": "Decline Push-Up",
+  "name_ko": "디클라인 푸시업",
+  "aliases": ["디클라인 푸쉬업", "디클라인 팔굽혀펴기"],
+  "equipment": "bodyweight",
+  "movement_pattern": "push",
+  "load_type": "bodyweight",
+  "volume_factor": 1,
+  "primary_muscles": ["chest"],
+  "secondary_muscles": ["front-delts", "triceps"],
+  "is_deprecated": false
+}
