@@ -1,6 +1,8 @@
 import { useTheme } from 'expo-router';
 import { SymbolView, type SymbolViewProps } from 'expo-symbols';
-import { Pressable, StyleSheet } from 'react-native';
+import { Platform, Pressable, StyleSheet, useWindowDimensions } from 'react-native';
+
+const SIZE = 22;
 
 const icons = {
   minimise: { ios: 'chevron.down', android: 'keyboard_arrow_down' },
@@ -16,6 +18,10 @@ interface Props {
 
 export function IconButton({ icon, label, onPress }: Props) {
   const { colors } = useTheme();
+  // On Android the symbol is a text glyph that grows with the font size setting,
+  // so its box has to grow too, or the glyph is cut off.
+  const { fontScale } = useWindowDimensions();
+  const box = Platform.OS === 'android' ? SIZE * fontScale : SIZE;
   return (
     <Pressable
       accessibilityRole="button"
@@ -23,7 +29,12 @@ export function IconButton({ icon, label, onPress }: Props) {
       onPress={onPress}
       style={({ pressed }) => [styles.button, pressed && styles.pressed]}
     >
-      <SymbolView name={icons[icon]} size={22} tintColor={colors.text} />
+      <SymbolView
+        name={icons[icon]}
+        size={SIZE}
+        tintColor={colors.text}
+        style={{ width: box, height: box }}
+      />
     </Pressable>
   );
 }
