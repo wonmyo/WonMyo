@@ -1,7 +1,7 @@
 # Design: Screens and Navigation
 
 - **Status**: Draft
-- **Last updated**: 2027-01-01
+- **Last updated**: 2027-01-02
 - **Related**: [FEATURES.md](../FEATURES.md),
   [ARCHITECTURE.md](../ARCHITECTURE.md),
   [workout-session.md](workout-session.md),
@@ -203,7 +203,7 @@ scrolling.
 
 | Element | Details |
 |---|---|
-| **Weight, reps** | `-` and `+` step; holding repeats. Tapping the number opens the number keypad with "Next" and "Done" above it. |
+| **Weight, reps** | `-` and `+` step; holding repeats. Tapping the number opens the number keypad. It has "Next" for the weight and "Done" for the reps. |
 | **RPE or RIR** | One row of values to tap. Tapping the selected one clears it. |
 | **Set number** | Opens the set menu: type (warm-up, working, failure), add drop, note, delete. |
 | **Target** | The routine's rep range and RPE. Left out without a routine. |

@@ -4,7 +4,10 @@ import { renderRouter } from 'expo-router/testing-library';
 import { prepareDatabase } from '@/db/database';
 
 jest.mock('expo-localization', () => ({ useLocales: () => [{ languageCode: 'en' }] }));
-jest.mock('@/db/database', () => ({ prepareDatabase: jest.fn() }));
+jest.mock('@/db/database', () => ({
+  ...jest.requireActual<typeof import('@/testing/database')>('@/testing/database'),
+  prepareDatabase: jest.fn(),
+}));
 
 test('no tab opens when the database fails, and trying again can help', async () => {
   jest

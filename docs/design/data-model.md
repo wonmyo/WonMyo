@@ -1,7 +1,7 @@
 # Design: Data Model
 
 - **Status**: Draft
-- **Last updated**: 2027-01-01
+- **Last updated**: 2027-01-02
 - **Related**: [FEATURES.md](../FEATURES.md),
   [calculations.md](calculations.md),
   [exercise-library.md](exercise-library.md),
@@ -318,7 +318,7 @@ set of that exercise
 | D3 | RPE vs RIR | Store whichever the user entered. Convert only when comparing (calculations C4). Alternative: store only RPE. | Proposed |
 | D4 | Unilateral exercises | Enter reps per side; `exercises.volume_factor` multiplies the volume (calculations C2). | Proposed |
 | D5 | Bodyweight exercises | `exercises.load_type`; sets and reps only until body weight is recorded (calculations C3). | Proposed |
-| D6 | UUID generation | UUID v7 via a small JS implementation; needs a secure random source (`expo-crypto`). | Proposed |
+| D6 | UUID generation | `toUuidV7` in `packages/core` puts the time into a random UUID v4. The app gets that one from the system through `expo`, so `expo-crypto` is not needed. | Accepted |
 | D7 | Tombstone cleanup | Hard-delete tombstones older than N days when sync is off; when sync is on, only after the server has acknowledged them. In both cases, keep a deleted exercise or routine as long as any log refers to it. | Open (Phase 3) |
 
 ## 7. Future tables (not in MVP)

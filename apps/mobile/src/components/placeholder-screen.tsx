@@ -1,6 +1,7 @@
 import { useTheme } from 'expo-router';
 import { StyleSheet, Text } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+
+import { TabScreen } from './tab-screen';
 
 interface Props {
   title: string;
@@ -11,17 +12,12 @@ interface Props {
 export function PlaceholderScreen({ title, text }: Props) {
   const { colors } = useTheme();
   return (
-    <SafeAreaView style={[styles.screen, { backgroundColor: colors.background }]}>
-      <Text accessibilityRole="header" style={[styles.title, { color: colors.text }]}>
-        {title}
-      </Text>
+    <TabScreen title={title}>
       <Text style={[styles.text, { color: colors.text }]}>{text}</Text>
-    </SafeAreaView>
+    </TabScreen>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, padding: 24, gap: 8 },
-  title: { fontSize: 32, fontWeight: '700' },
-  text: { fontSize: 17 },
+  text: { fontSize: 17, paddingHorizontal: 20, paddingVertical: 8 },
 });

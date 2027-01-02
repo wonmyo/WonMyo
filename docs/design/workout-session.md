@@ -1,7 +1,7 @@
 # Design: Workout Session
 
 - **Status**: Draft
-- **Last updated**: 2027-01-01
+- **Last updated**: 2027-01-02
 - **Related**: [FEATURES.md §1](../FEATURES.md#1-workout-logging),
   [ARCHITECTURE.md](../ARCHITECTURE.md),
   [data-model.md](data-model.md),
@@ -216,10 +216,12 @@ On launch, and when the app returns to the foreground:
 
 1. Is a workout in progress? If not, nothing happens.
 2. Was the last activity less than 4 hours ago? Then the workout opens as it
-   was, and the timer continues if `ends_at` has not passed.
+   was, and the timer continues if `ends_at` has not passed. An app that was
+   only in the background stays on the screen where the user left it.
 3. Otherwise the user probably forgot to finish. The app asks:
    - **Finish**: ends the workout at the time of the last completed set
-   - **Continue**: keeps it running
+   - **Continue**: keeps it running and counts as activity, until the app is
+     closed
    - **Discard**: deletes it, after confirmation
 
 "Last activity" is the latest `completed_at`, or `started_at` if no set is

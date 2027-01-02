@@ -130,6 +130,10 @@ flowchart TD
 | **Repositories** | Read and write SQLite, hide soft-deleted rows, set `updated_at` | Calculate statistics |
 | **Platform adapters** | Wrap Expo modules behind small interfaces so they can be faked in tests | Make product decisions |
 
+The workout in progress is not part of the UI state. Its repository reads it
+again after every write and tells the screens that show it, so they never
+disagree with the database.
+
 ## 4. Key flows
 
 ### Logging a set [M]
